@@ -1,6 +1,6 @@
 # Known CVEs — LOW and UNKNOWN
 
-_Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
+_Generated 2026-11-30 02:49 UTC._ Back to the [summary](known-cves.md).
 
 | CVE | Severity | Package | Status | Affects |
 |-----|----------|---------|--------|---------|
@@ -285,110 +285,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-91782](https://nvd.nist.gov/vuln/detail/CVE-2026-91782) | LOW | `binutils-x86-64-linux-gnu` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2022-0563](https://nvd.nist.gov/vuln/detail/CVE-2022-0563) | LOW | `bsdutils` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2025-14104](https://nvd.nist.gov/vuln/detail/CVE-2025-14104) | LOW | `bsdutils` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-121029](https://nvd.nist.gov/vuln/detail/CVE-2026-121029) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121041](https://nvd.nist.gov/vuln/detail/CVE-2026-121041) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121043](https://nvd.nist.gov/vuln/detail/CVE-2026-121043) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121045](https://nvd.nist.gov/vuln/detail/CVE-2026-121045) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121046](https://nvd.nist.gov/vuln/detail/CVE-2026-121046) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121050](https://nvd.nist.gov/vuln/detail/CVE-2026-121050) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121053](https://nvd.nist.gov/vuln/detail/CVE-2026-121053) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121054](https://nvd.nist.gov/vuln/detail/CVE-2026-121054) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121055](https://nvd.nist.gov/vuln/detail/CVE-2026-121055) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121064](https://nvd.nist.gov/vuln/detail/CVE-2026-121064) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121069](https://nvd.nist.gov/vuln/detail/CVE-2026-121069) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121073](https://nvd.nist.gov/vuln/detail/CVE-2026-121073) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121081](https://nvd.nist.gov/vuln/detail/CVE-2026-121081) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121085](https://nvd.nist.gov/vuln/detail/CVE-2026-121085) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121092](https://nvd.nist.gov/vuln/detail/CVE-2026-121092) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121093](https://nvd.nist.gov/vuln/detail/CVE-2026-121093) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121109](https://nvd.nist.gov/vuln/detail/CVE-2026-121109) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121111](https://nvd.nist.gov/vuln/detail/CVE-2026-121111) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121121](https://nvd.nist.gov/vuln/detail/CVE-2026-121121) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121125](https://nvd.nist.gov/vuln/detail/CVE-2026-121125) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121130](https://nvd.nist.gov/vuln/detail/CVE-2026-121130) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121138](https://nvd.nist.gov/vuln/detail/CVE-2026-121138) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121142](https://nvd.nist.gov/vuln/detail/CVE-2026-121142) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121157](https://nvd.nist.gov/vuln/detail/CVE-2026-121157) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121159](https://nvd.nist.gov/vuln/detail/CVE-2026-121159) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121162](https://nvd.nist.gov/vuln/detail/CVE-2026-121162) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121165](https://nvd.nist.gov/vuln/detail/CVE-2026-121165) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121168](https://nvd.nist.gov/vuln/detail/CVE-2026-121168) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121169](https://nvd.nist.gov/vuln/detail/CVE-2026-121169) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121172](https://nvd.nist.gov/vuln/detail/CVE-2026-121172) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121175](https://nvd.nist.gov/vuln/detail/CVE-2026-121175) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121189](https://nvd.nist.gov/vuln/detail/CVE-2026-121189) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121190](https://nvd.nist.gov/vuln/detail/CVE-2026-121190) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121195](https://nvd.nist.gov/vuln/detail/CVE-2026-121195) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121198](https://nvd.nist.gov/vuln/detail/CVE-2026-121198) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121204](https://nvd.nist.gov/vuln/detail/CVE-2026-121204) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121205](https://nvd.nist.gov/vuln/detail/CVE-2026-121205) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121206](https://nvd.nist.gov/vuln/detail/CVE-2026-121206) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121209](https://nvd.nist.gov/vuln/detail/CVE-2026-121209) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121217](https://nvd.nist.gov/vuln/detail/CVE-2026-121217) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121222](https://nvd.nist.gov/vuln/detail/CVE-2026-121222) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121225](https://nvd.nist.gov/vuln/detail/CVE-2026-121225) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121230](https://nvd.nist.gov/vuln/detail/CVE-2026-121230) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121232](https://nvd.nist.gov/vuln/detail/CVE-2026-121232) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121235](https://nvd.nist.gov/vuln/detail/CVE-2026-121235) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121236](https://nvd.nist.gov/vuln/detail/CVE-2026-121236) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121240](https://nvd.nist.gov/vuln/detail/CVE-2026-121240) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121243](https://nvd.nist.gov/vuln/detail/CVE-2026-121243) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121251](https://nvd.nist.gov/vuln/detail/CVE-2026-121251) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121252](https://nvd.nist.gov/vuln/detail/CVE-2026-121252) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-121253](https://nvd.nist.gov/vuln/detail/CVE-2026-121253) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130904](https://nvd.nist.gov/vuln/detail/CVE-2026-130904) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130906](https://nvd.nist.gov/vuln/detail/CVE-2026-130906) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130908](https://nvd.nist.gov/vuln/detail/CVE-2026-130908) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130911](https://nvd.nist.gov/vuln/detail/CVE-2026-130911) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130912](https://nvd.nist.gov/vuln/detail/CVE-2026-130912) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130916](https://nvd.nist.gov/vuln/detail/CVE-2026-130916) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130918](https://nvd.nist.gov/vuln/detail/CVE-2026-130918) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130919](https://nvd.nist.gov/vuln/detail/CVE-2026-130919) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130920](https://nvd.nist.gov/vuln/detail/CVE-2026-130920) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130921](https://nvd.nist.gov/vuln/detail/CVE-2026-130921) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130922](https://nvd.nist.gov/vuln/detail/CVE-2026-130922) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130925](https://nvd.nist.gov/vuln/detail/CVE-2026-130925) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130927](https://nvd.nist.gov/vuln/detail/CVE-2026-130927) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130931](https://nvd.nist.gov/vuln/detail/CVE-2026-130931) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130935](https://nvd.nist.gov/vuln/detail/CVE-2026-130935) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130939](https://nvd.nist.gov/vuln/detail/CVE-2026-130939) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130949](https://nvd.nist.gov/vuln/detail/CVE-2026-130949) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130950](https://nvd.nist.gov/vuln/detail/CVE-2026-130950) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130953](https://nvd.nist.gov/vuln/detail/CVE-2026-130953) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130955](https://nvd.nist.gov/vuln/detail/CVE-2026-130955) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130964](https://nvd.nist.gov/vuln/detail/CVE-2026-130964) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130966](https://nvd.nist.gov/vuln/detail/CVE-2026-130966) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130967](https://nvd.nist.gov/vuln/detail/CVE-2026-130967) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130972](https://nvd.nist.gov/vuln/detail/CVE-2026-130972) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130973](https://nvd.nist.gov/vuln/detail/CVE-2026-130973) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130978](https://nvd.nist.gov/vuln/detail/CVE-2026-130978) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130981](https://nvd.nist.gov/vuln/detail/CVE-2026-130981) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130983](https://nvd.nist.gov/vuln/detail/CVE-2026-130983) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130993](https://nvd.nist.gov/vuln/detail/CVE-2026-130993) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-130998](https://nvd.nist.gov/vuln/detail/CVE-2026-130998) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131001](https://nvd.nist.gov/vuln/detail/CVE-2026-131001) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131005](https://nvd.nist.gov/vuln/detail/CVE-2026-131005) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131009](https://nvd.nist.gov/vuln/detail/CVE-2026-131009) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131012](https://nvd.nist.gov/vuln/detail/CVE-2026-131012) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131016](https://nvd.nist.gov/vuln/detail/CVE-2026-131016) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131018](https://nvd.nist.gov/vuln/detail/CVE-2026-131018) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131027](https://nvd.nist.gov/vuln/detail/CVE-2026-131027) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131029](https://nvd.nist.gov/vuln/detail/CVE-2026-131029) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131034](https://nvd.nist.gov/vuln/detail/CVE-2026-131034) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131035](https://nvd.nist.gov/vuln/detail/CVE-2026-131035) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131037](https://nvd.nist.gov/vuln/detail/CVE-2026-131037) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131040](https://nvd.nist.gov/vuln/detail/CVE-2026-131040) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131041](https://nvd.nist.gov/vuln/detail/CVE-2026-131041) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131049](https://nvd.nist.gov/vuln/detail/CVE-2026-131049) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131055](https://nvd.nist.gov/vuln/detail/CVE-2026-131055) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131072](https://nvd.nist.gov/vuln/detail/CVE-2026-131072) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131073](https://nvd.nist.gov/vuln/detail/CVE-2026-131073) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131085](https://nvd.nist.gov/vuln/detail/CVE-2026-131085) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131088](https://nvd.nist.gov/vuln/detail/CVE-2026-131088) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131098](https://nvd.nist.gov/vuln/detail/CVE-2026-131098) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131099](https://nvd.nist.gov/vuln/detail/CVE-2026-131099) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131102](https://nvd.nist.gov/vuln/detail/CVE-2026-131102) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-131105](https://nvd.nist.gov/vuln/detail/CVE-2026-131105) | LOW | `chromium-sandbox` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781) | LOW | `coreutils` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2017-18018](https://nvd.nist.gov/vuln/detail/CVE-2017-18018) | LOW | `coreutils` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2025-5278](https://nvd.nist.gov/vuln/detail/CVE-2025-5278) | LOW | `coreutils` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
@@ -482,6 +378,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135727](https://nvd.nist.gov/vuln/detail/CVE-2026-135727) | LOW | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135729](https://nvd.nist.gov/vuln/detail/CVE-2026-135729) | LOW | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135730](https://nvd.nist.gov/vuln/detail/CVE-2026-135730) | LOW | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137076](https://nvd.nist.gov/vuln/detail/CVE-2026-137076) | LOW | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-30999](https://nvd.nist.gov/vuln/detail/CVE-2026-30999) | LOW | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2012-5639](https://nvd.nist.gov/vuln/detail/CVE-2012-5639) | LOW | `fonts-opensymbol` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2018-10583](https://nvd.nist.gov/vuln/detail/CVE-2018-10583) | LOW | `fonts-opensymbol` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
@@ -577,10 +474,10 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130660](https://nvd.nist.gov/vuln/detail/CVE-2026-130660) | LOW | `imagemagick` | unpatched · no fix | 8 images · v4.2, v5.2 |
 | [CVE-2026-130662](https://nvd.nist.gov/vuln/detail/CVE-2026-130662) | LOW | `imagemagick` | unpatched · no fix | 8 images · v4.2, v5.2 |
 | [CVE-2026-130664](https://nvd.nist.gov/vuln/detail/CVE-2026-130664) | LOW | `imagemagick` | unpatched · no fix | 8 images · v4.2, v5.2 |
-| [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `imagemagick` | unpatched · no fix | 8 images · v4.2, v5.2 |
-| [CVE-2026-130668](https://nvd.nist.gov/vuln/detail/CVE-2026-130668) | LOW | `imagemagick` | unpatched · no fix | 4 images · v4.2 |
-| [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `imagemagick` | unpatched · no fix | 8 images · v4.2, v5.2 |
+| [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `imagemagick` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `imagemagick` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `imagemagick` | unpatched · no fix | 8 images · v4.2, v5.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `imagemagick` | unpatched · no fix | 8 images · v4.2, v5.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `imagemagick` | unpatched · no fix | 8 images · v4.2, v5.2 |
 | [CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
@@ -601,10 +498,8 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130660](https://nvd.nist.gov/vuln/detail/CVE-2026-130660) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130662](https://nvd.nist.gov/vuln/detail/CVE-2026-130662) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130664](https://nvd.nist.gov/vuln/detail/CVE-2026-130664) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130668](https://nvd.nist.gov/vuln/detail/CVE-2026-130668) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `imagemagick-6-common` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
 | [CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
@@ -625,10 +520,8 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130660](https://nvd.nist.gov/vuln/detail/CVE-2026-130660) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
 | [CVE-2026-130662](https://nvd.nist.gov/vuln/detail/CVE-2026-130662) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
 | [CVE-2026-130664](https://nvd.nist.gov/vuln/detail/CVE-2026-130664) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
-| [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
-| [CVE-2026-130668](https://nvd.nist.gov/vuln/detail/CVE-2026-130668) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
-| [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `imagemagick-6.q16` | unpatched · no fix | 4 images · v4.2 |
 | [CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406) | LOW | `imagemagick-7-common` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134) | LOW | `imagemagick-7-common` | unpatched · no fix | 4 images · v5.2 |
@@ -651,6 +544,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `imagemagick-7-common` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `imagemagick-7-common` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `imagemagick-7-common` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `imagemagick-7-common` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `imagemagick-7-common` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406) | LOW | `imagemagick-7.q16` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134) | LOW | `imagemagick-7.q16` | unpatched · no fix | 4 images · v5.2 |
@@ -673,6 +567,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `imagemagick-7.q16` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `imagemagick-7.q16` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `imagemagick-7.q16` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `imagemagick-7.q16` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `imagemagick-7.q16` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2022-32325](https://nvd.nist.gov/vuln/detail/CVE-2022-32325) | LOW | `jpegoptim` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-27781](https://nvd.nist.gov/vuln/detail/CVE-2023-27781) | LOW | `jpegoptim` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
@@ -736,6 +631,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135727](https://nvd.nist.gov/vuln/detail/CVE-2026-135727) | LOW | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135729](https://nvd.nist.gov/vuln/detail/CVE-2026-135729) | LOW | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135730](https://nvd.nist.gov/vuln/detail/CVE-2026-135730) | LOW | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137076](https://nvd.nist.gov/vuln/detail/CVE-2026-137076) | LOW | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-30999](https://nvd.nist.gov/vuln/detail/CVE-2026-30999) | LOW | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107660](https://nvd.nist.gov/vuln/detail/CVE-2026-107660) | LOW | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107676](https://nvd.nist.gov/vuln/detail/CVE-2026-107676) | LOW | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
@@ -777,6 +673,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135727](https://nvd.nist.gov/vuln/detail/CVE-2026-135727) | LOW | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135729](https://nvd.nist.gov/vuln/detail/CVE-2026-135729) | LOW | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135730](https://nvd.nist.gov/vuln/detail/CVE-2026-135730) | LOW | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137076](https://nvd.nist.gov/vuln/detail/CVE-2026-137076) | LOW | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-30999](https://nvd.nist.gov/vuln/detail/CVE-2026-30999) | LOW | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107660](https://nvd.nist.gov/vuln/detail/CVE-2026-107660) | LOW | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107676](https://nvd.nist.gov/vuln/detail/CVE-2026-107676) | LOW | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
@@ -818,6 +715,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135727](https://nvd.nist.gov/vuln/detail/CVE-2026-135727) | LOW | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135729](https://nvd.nist.gov/vuln/detail/CVE-2026-135729) | LOW | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135730](https://nvd.nist.gov/vuln/detail/CVE-2026-135730) | LOW | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137076](https://nvd.nist.gov/vuln/detail/CVE-2026-137076) | LOW | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-30999](https://nvd.nist.gov/vuln/detail/CVE-2026-30999) | LOW | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107660](https://nvd.nist.gov/vuln/detail/CVE-2026-107660) | LOW | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107676](https://nvd.nist.gov/vuln/detail/CVE-2026-107676) | LOW | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
@@ -859,6 +757,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135727](https://nvd.nist.gov/vuln/detail/CVE-2026-135727) | LOW | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135729](https://nvd.nist.gov/vuln/detail/CVE-2026-135729) | LOW | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135730](https://nvd.nist.gov/vuln/detail/CVE-2026-135730) | LOW | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137076](https://nvd.nist.gov/vuln/detail/CVE-2026-137076) | LOW | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-30999](https://nvd.nist.gov/vuln/detail/CVE-2026-30999) | LOW | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107660](https://nvd.nist.gov/vuln/detail/CVE-2026-107660) | LOW | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107676](https://nvd.nist.gov/vuln/detail/CVE-2026-107676) | LOW | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
@@ -900,6 +799,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135727](https://nvd.nist.gov/vuln/detail/CVE-2026-135727) | LOW | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135729](https://nvd.nist.gov/vuln/detail/CVE-2026-135729) | LOW | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135730](https://nvd.nist.gov/vuln/detail/CVE-2026-135730) | LOW | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137076](https://nvd.nist.gov/vuln/detail/CVE-2026-137076) | LOW | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-30999](https://nvd.nist.gov/vuln/detail/CVE-2026-30999) | LOW | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716) | LOW | `libbinutils` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2018-20673](https://nvd.nist.gov/vuln/detail/CVE-2018-20673) | LOW | `libbinutils` | unpatched · no fix | 5 images · v5.2 |
@@ -1178,7 +1078,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-91781](https://nvd.nist.gov/vuln/detail/CVE-2026-91781) | LOW | `libctf0` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2026-91782](https://nvd.nist.gov/vuln/detail/CVE-2026-91782) | LOW | `libctf0` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2014-8166](https://nvd.nist.gov/vuln/detail/CVE-2014-8166) | LOW | `libcups2` | unpatched · no fix | 12 images · v3.8, v4.2 |
-| [CVE-2026-105326](https://nvd.nist.gov/vuln/detail/CVE-2026-105326) | LOW | `libcups2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-87876](https://nvd.nist.gov/vuln/detail/CVE-2026-87876) | LOW | `libcups2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2014-8166](https://nvd.nist.gov/vuln/detail/CVE-2014-8166) | LOW | `libcups2t64` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-105326](https://nvd.nist.gov/vuln/detail/CVE-2026-105326) | LOW | `libcups2t64` | unpatched · no fix | 4 images · v5.2 |
@@ -1359,6 +1258,8 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2023-45922](https://nvd.nist.gov/vuln/detail/CVE-2023-45922) | LOW | `libglx-mesa0` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-45931](https://nvd.nist.gov/vuln/detail/CVE-2023-45931) | LOW | `libglx-mesa0` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-45924](https://nvd.nist.gov/vuln/detail/CVE-2023-45924) | LOW | `libglx0` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-111152](https://nvd.nist.gov/vuln/detail/CVE-2026-111152) | LOW | `libgme0` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-111153](https://nvd.nist.gov/vuln/detail/CVE-2026-111153) | LOW | `libgme0` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2011-3389](https://nvd.nist.gov/vuln/detail/CVE-2011-3389) | LOW | `libgnutls-dane0` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-67693](https://nvd.nist.gov/vuln/detail/CVE-2026-67693) | LOW | `libgnutls-dane0` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-88647](https://nvd.nist.gov/vuln/detail/CVE-2026-88647) | LOW | `libgnutls-dane0` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -1577,10 +1478,8 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130660](https://nvd.nist.gov/vuln/detail/CVE-2026-130660) | LOW | `libmagickcore-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130662](https://nvd.nist.gov/vuln/detail/CVE-2026-130662) | LOW | `libmagickcore-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130664](https://nvd.nist.gov/vuln/detail/CVE-2026-130664) | LOW | `libmagickcore-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `libmagickcore-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130668](https://nvd.nist.gov/vuln/detail/CVE-2026-130668) | LOW | `libmagickcore-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `libmagickcore-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `libmagickcore-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `libmagickcore-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `libmagickcore-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
@@ -1601,10 +1500,8 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130660](https://nvd.nist.gov/vuln/detail/CVE-2026-130660) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130662](https://nvd.nist.gov/vuln/detail/CVE-2026-130662) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130664](https://nvd.nist.gov/vuln/detail/CVE-2026-130664) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130668](https://nvd.nist.gov/vuln/detail/CVE-2026-130668) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `libmagickcore-6.q16-6-extra` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406) | LOW | `libmagickcore-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134) | LOW | `libmagickcore-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
@@ -1627,6 +1524,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `libmagickcore-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `libmagickcore-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `libmagickcore-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `libmagickcore-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `libmagickcore-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406) | LOW | `libmagickcore-7.q16-10-extra` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134) | LOW | `libmagickcore-7.q16-10-extra` | unpatched · no fix | 4 images · v5.2 |
@@ -1649,6 +1547,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `libmagickcore-7.q16-10-extra` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `libmagickcore-7.q16-10-extra` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `libmagickcore-7.q16-10-extra` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `libmagickcore-7.q16-10-extra` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `libmagickcore-7.q16-10-extra` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
@@ -1669,10 +1568,8 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130660](https://nvd.nist.gov/vuln/detail/CVE-2026-130660) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130662](https://nvd.nist.gov/vuln/detail/CVE-2026-130662) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130664](https://nvd.nist.gov/vuln/detail/CVE-2026-130664) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130668](https://nvd.nist.gov/vuln/detail/CVE-2026-130668) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `libmagickwand-6.q16-6` | unpatched · no fix | 6 images · v3.8, v4.2 |
 | [CVE-2005-0406](https://nvd.nist.gov/vuln/detail/CVE-2005-0406) | LOW | `libmagickwand-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2008-3134](https://nvd.nist.gov/vuln/detail/CVE-2008-3134) | LOW | `libmagickwand-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
@@ -1695,6 +1592,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-130665](https://nvd.nist.gov/vuln/detail/CVE-2026-130665) | LOW | `libmagickwand-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130669](https://nvd.nist.gov/vuln/detail/CVE-2026-130669) | LOW | `libmagickwand-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-130670](https://nvd.nist.gov/vuln/detail/CVE-2026-130670) | LOW | `libmagickwand-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137464](https://nvd.nist.gov/vuln/detail/CVE-2026-137464) | LOW | `libmagickwand-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-66011](https://nvd.nist.gov/vuln/detail/CVE-2026-66011) | LOW | `libmagickwand-7.q16-10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2018-1000520](https://nvd.nist.gov/vuln/detail/CVE-2018-1000520) | LOW | `libmbedcrypto16` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2025-66442](https://nvd.nist.gov/vuln/detail/CVE-2025-66442) | LOW | `libmbedcrypto16` | unpatched · no fix | 4 images · v5.2 |
@@ -1740,10 +1638,15 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2018-16376](https://nvd.nist.gov/vuln/detail/CVE-2018-16376) | LOW | `libopenjp2-7` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2019-6988](https://nvd.nist.gov/vuln/detail/CVE-2019-6988) | LOW | `libopenjp2-7` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-39327](https://nvd.nist.gov/vuln/detail/CVE-2023-39327) | LOW | `libopenjp2-7` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-137898](https://nvd.nist.gov/vuln/detail/CVE-2026-137898) | LOW | `libpam-modules` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-137898](https://nvd.nist.gov/vuln/detail/CVE-2026-137898) | LOW | `libpam-modules-bin` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-137898](https://nvd.nist.gov/vuln/detail/CVE-2026-137898) | LOW | `libpam-runtime` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392) | LOW | `libpam-systemd` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437) | LOW | `libpam-systemd` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-31438](https://nvd.nist.gov/vuln/detail/CVE-2023-31438) | LOW | `libpam-systemd` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-31439](https://nvd.nist.gov/vuln/detail/CVE-2023-31439) | LOW | `libpam-systemd` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-137898](https://nvd.nist.gov/vuln/detail/CVE-2026-137898) | LOW | `libpam0g` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-137898](https://nvd.nist.gov/vuln/detail/CVE-2026-137898) | LOW | `libpam0g-dev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2019-11023](https://nvd.nist.gov/vuln/detail/CVE-2019-11023) | LOW | `libpathplan4` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-46045](https://nvd.nist.gov/vuln/detail/CVE-2023-46045) | LOW | `libpathplan4` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2011-4116](https://nvd.nist.gov/vuln/detail/CVE-2011-4116) | LOW | `libperl5.36` | unpatched · no fix | 12 images · v3.8, v4.2 |
@@ -1825,6 +1728,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135727](https://nvd.nist.gov/vuln/detail/CVE-2026-135727) | LOW | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135729](https://nvd.nist.gov/vuln/detail/CVE-2026-135729) | LOW | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135730](https://nvd.nist.gov/vuln/detail/CVE-2026-135730) | LOW | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137076](https://nvd.nist.gov/vuln/detail/CVE-2026-137076) | LOW | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-30999](https://nvd.nist.gov/vuln/detail/CVE-2026-30999) | LOW | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2023-4016](https://nvd.nist.gov/vuln/detail/CVE-2023-4016) | LOW | `libproc2-0` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2015-5237](https://nvd.nist.gov/vuln/detail/CVE-2015-5237) | LOW | `libprotobuf32t64` | unpatched · no fix | 1 image · v5.2 |
@@ -2079,6 +1983,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135727](https://nvd.nist.gov/vuln/detail/CVE-2026-135727) | LOW | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135729](https://nvd.nist.gov/vuln/detail/CVE-2026-135729) | LOW | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135730](https://nvd.nist.gov/vuln/detail/CVE-2026-135730) | LOW | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137076](https://nvd.nist.gov/vuln/detail/CVE-2026-137076) | LOW | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-30999](https://nvd.nist.gov/vuln/detail/CVE-2026-30999) | LOW | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107660](https://nvd.nist.gov/vuln/detail/CVE-2026-107660) | LOW | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-107676](https://nvd.nist.gov/vuln/detail/CVE-2026-107676) | LOW | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
@@ -2120,6 +2025,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135727](https://nvd.nist.gov/vuln/detail/CVE-2026-135727) | LOW | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135729](https://nvd.nist.gov/vuln/detail/CVE-2026-135729) | LOW | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135730](https://nvd.nist.gov/vuln/detail/CVE-2026-135730) | LOW | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137076](https://nvd.nist.gov/vuln/detail/CVE-2026-137076) | LOW | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-30999](https://nvd.nist.gov/vuln/detail/CVE-2026-30999) | LOW | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2013-4392](https://nvd.nist.gov/vuln/detail/CVE-2013-4392) | LOW | `libsystemd-shared` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-31437](https://nvd.nist.gov/vuln/detail/CVE-2023-31437) | LOW | `libsystemd-shared` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
@@ -2236,6 +2142,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | `TEMP-0628843-DBAD28` | LOW | `login.defs` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2008-1687](https://nvd.nist.gov/vuln/detail/CVE-2008-1687) | LOW | `m4` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2008-1688](https://nvd.nist.gov/vuln/detail/CVE-2008-1688) | LOW | `m4` | unpatched · no fix | 5 images · v5.2 |
+| [CVE-2026-107189](https://nvd.nist.gov/vuln/detail/CVE-2026-107189) | LOW | `m4` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2023-45913](https://nvd.nist.gov/vuln/detail/CVE-2023-45913) | LOW | `mesa-libgallium` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2023-45919](https://nvd.nist.gov/vuln/detail/CVE-2023-45919) | LOW | `mesa-libgallium` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2023-45922](https://nvd.nist.gov/vuln/detail/CVE-2023-45922) | LOW | `mesa-libgallium` | unpatched · no fix | 4 images · v5.2 |
@@ -2383,6 +2290,13 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135738](https://nvd.nist.gov/vuln/detail/CVE-2026-135738) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135740](https://nvd.nist.gov/vuln/detail/CVE-2026-135740) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135742](https://nvd.nist.gov/vuln/detail/CVE-2026-135742) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137905](https://nvd.nist.gov/vuln/detail/CVE-2026-137905) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137906](https://nvd.nist.gov/vuln/detail/CVE-2026-137906) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137907](https://nvd.nist.gov/vuln/detail/CVE-2026-137907) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137908](https://nvd.nist.gov/vuln/detail/CVE-2026-137908) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137909](https://nvd.nist.gov/vuln/detail/CVE-2026-137909) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137910](https://nvd.nist.gov/vuln/detail/CVE-2026-137910) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137911](https://nvd.nist.gov/vuln/detail/CVE-2026-137911) | UNKNOWN | `ffmpeg` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-33337](https://nvd.nist.gov/vuln/detail/CVE-2026-33337) | UNKNOWN | `firebird-utils` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-34232](https://nvd.nist.gov/vuln/detail/CVE-2026-34232) | UNKNOWN | `firebird-utils` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-35215](https://nvd.nist.gov/vuln/detail/CVE-2026-35215) | UNKNOWN | `firebird-utils` | unpatched · no fix | 1 image · v5.2 |
@@ -2410,7 +2324,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-33337](https://nvd.nist.gov/vuln/detail/CVE-2026-33337) | UNKNOWN | `firebird4.0-utils` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-34232](https://nvd.nist.gov/vuln/detail/CVE-2026-34232) | UNKNOWN | `firebird4.0-utils` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-35215](https://nvd.nist.gov/vuln/detail/CVE-2026-35215) | UNKNOWN | `firebird4.0-utils` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `fonts-opensymbol` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `fonts-opensymbol` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `fonts-opensymbol` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `fonts-opensymbol` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -2594,6 +2507,13 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135738](https://nvd.nist.gov/vuln/detail/CVE-2026-135738) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135740](https://nvd.nist.gov/vuln/detail/CVE-2026-135740) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135742](https://nvd.nist.gov/vuln/detail/CVE-2026-135742) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137905](https://nvd.nist.gov/vuln/detail/CVE-2026-137905) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137906](https://nvd.nist.gov/vuln/detail/CVE-2026-137906) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137907](https://nvd.nist.gov/vuln/detail/CVE-2026-137907) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137908](https://nvd.nist.gov/vuln/detail/CVE-2026-137908) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137909](https://nvd.nist.gov/vuln/detail/CVE-2026-137909) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137910](https://nvd.nist.gov/vuln/detail/CVE-2026-137910) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137911](https://nvd.nist.gov/vuln/detail/CVE-2026-137911) | UNKNOWN | `libavcodec61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125203](https://nvd.nist.gov/vuln/detail/CVE-2026-125203) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125259](https://nvd.nist.gov/vuln/detail/CVE-2026-125259) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125267](https://nvd.nist.gov/vuln/detail/CVE-2026-125267) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
@@ -2604,6 +2524,13 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135738](https://nvd.nist.gov/vuln/detail/CVE-2026-135738) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135740](https://nvd.nist.gov/vuln/detail/CVE-2026-135740) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135742](https://nvd.nist.gov/vuln/detail/CVE-2026-135742) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137905](https://nvd.nist.gov/vuln/detail/CVE-2026-137905) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137906](https://nvd.nist.gov/vuln/detail/CVE-2026-137906) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137907](https://nvd.nist.gov/vuln/detail/CVE-2026-137907) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137908](https://nvd.nist.gov/vuln/detail/CVE-2026-137908) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137909](https://nvd.nist.gov/vuln/detail/CVE-2026-137909) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137910](https://nvd.nist.gov/vuln/detail/CVE-2026-137910) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137911](https://nvd.nist.gov/vuln/detail/CVE-2026-137911) | UNKNOWN | `libavdevice61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125203](https://nvd.nist.gov/vuln/detail/CVE-2026-125203) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125259](https://nvd.nist.gov/vuln/detail/CVE-2026-125259) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125267](https://nvd.nist.gov/vuln/detail/CVE-2026-125267) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
@@ -2614,6 +2541,13 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135738](https://nvd.nist.gov/vuln/detail/CVE-2026-135738) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135740](https://nvd.nist.gov/vuln/detail/CVE-2026-135740) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135742](https://nvd.nist.gov/vuln/detail/CVE-2026-135742) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137905](https://nvd.nist.gov/vuln/detail/CVE-2026-137905) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137906](https://nvd.nist.gov/vuln/detail/CVE-2026-137906) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137907](https://nvd.nist.gov/vuln/detail/CVE-2026-137907) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137908](https://nvd.nist.gov/vuln/detail/CVE-2026-137908) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137909](https://nvd.nist.gov/vuln/detail/CVE-2026-137909) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137910](https://nvd.nist.gov/vuln/detail/CVE-2026-137910) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137911](https://nvd.nist.gov/vuln/detail/CVE-2026-137911) | UNKNOWN | `libavfilter10` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125203](https://nvd.nist.gov/vuln/detail/CVE-2026-125203) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125259](https://nvd.nist.gov/vuln/detail/CVE-2026-125259) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125267](https://nvd.nist.gov/vuln/detail/CVE-2026-125267) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
@@ -2624,6 +2558,13 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135738](https://nvd.nist.gov/vuln/detail/CVE-2026-135738) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135740](https://nvd.nist.gov/vuln/detail/CVE-2026-135740) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135742](https://nvd.nist.gov/vuln/detail/CVE-2026-135742) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137905](https://nvd.nist.gov/vuln/detail/CVE-2026-137905) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137906](https://nvd.nist.gov/vuln/detail/CVE-2026-137906) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137907](https://nvd.nist.gov/vuln/detail/CVE-2026-137907) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137908](https://nvd.nist.gov/vuln/detail/CVE-2026-137908) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137909](https://nvd.nist.gov/vuln/detail/CVE-2026-137909) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137910](https://nvd.nist.gov/vuln/detail/CVE-2026-137910) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137911](https://nvd.nist.gov/vuln/detail/CVE-2026-137911) | UNKNOWN | `libavformat61` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125203](https://nvd.nist.gov/vuln/detail/CVE-2026-125203) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125259](https://nvd.nist.gov/vuln/detail/CVE-2026-125259) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125267](https://nvd.nist.gov/vuln/detail/CVE-2026-125267) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
@@ -2634,6 +2575,13 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135738](https://nvd.nist.gov/vuln/detail/CVE-2026-135738) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135740](https://nvd.nist.gov/vuln/detail/CVE-2026-135740) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135742](https://nvd.nist.gov/vuln/detail/CVE-2026-135742) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137905](https://nvd.nist.gov/vuln/detail/CVE-2026-137905) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137906](https://nvd.nist.gov/vuln/detail/CVE-2026-137906) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137907](https://nvd.nist.gov/vuln/detail/CVE-2026-137907) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137908](https://nvd.nist.gov/vuln/detail/CVE-2026-137908) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137909](https://nvd.nist.gov/vuln/detail/CVE-2026-137909) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137910](https://nvd.nist.gov/vuln/detail/CVE-2026-137910) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137911](https://nvd.nist.gov/vuln/detail/CVE-2026-137911) | UNKNOWN | `libavutil59` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-111792](https://nvd.nist.gov/vuln/detail/CVE-2026-111792) | UNKNOWN | `libbatik-java` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-40853](https://nvd.nist.gov/vuln/detail/CVE-2026-40853) | UNKNOWN | `libbatik-java` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-44929](https://nvd.nist.gov/vuln/detail/CVE-2026-44929) | UNKNOWN | `libbatik-java` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
@@ -2673,6 +2621,8 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | `TEMP-0000000-A338F9` | UNKNOWN | `libde265-0` | unpatched · no fix | 4 images · v5.2 |
 | `TEMP-0000000-FE6BBE` | UNKNOWN | `libde265-0` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-91094](https://nvd.nist.gov/vuln/detail/CVE-2026-91094) | UNKNOWN | `libdpkg-perl` | unpatched · no fix | 5 images · v5.2 |
+| [CVE-2026-137951](https://nvd.nist.gov/vuln/detail/CVE-2026-137951) | UNKNOWN | `libexpat1` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-137992](https://nvd.nist.gov/vuln/detail/CVE-2026-137992) | UNKNOWN | `libexpat1` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-33337](https://nvd.nist.gov/vuln/detail/CVE-2026-33337) | UNKNOWN | `libfbclient2` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-34232](https://nvd.nist.gov/vuln/detail/CVE-2026-34232) | UNKNOWN | `libfbclient2` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-35215](https://nvd.nist.gov/vuln/detail/CVE-2026-35215) | UNKNOWN | `libfbclient2` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
@@ -2683,18 +2633,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | `TEMP-0000000-C52F0F` | UNKNOWN | `libgd3` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | `TEMP-0000000-C88422` | UNKNOWN | `libgd3` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | `TEMP-1153907-6AC3DD` | UNKNOWN | `libgd3` | unpatched · no fix | 12 images · v3.8, v4.2 |
-| [CVE-2026-127039](https://nvd.nist.gov/vuln/detail/CVE-2026-127039) | UNKNOWN | `libgnutls-dane0` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-127040](https://nvd.nist.gov/vuln/detail/CVE-2026-127040) | UNKNOWN | `libgnutls-dane0` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-127231](https://nvd.nist.gov/vuln/detail/CVE-2026-127231) | UNKNOWN | `libgnutls-dane0` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-127039](https://nvd.nist.gov/vuln/detail/CVE-2026-127039) | UNKNOWN | `libgnutls-dane0t64` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-127040](https://nvd.nist.gov/vuln/detail/CVE-2026-127040) | UNKNOWN | `libgnutls-dane0t64` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-127231](https://nvd.nist.gov/vuln/detail/CVE-2026-127231) | UNKNOWN | `libgnutls-dane0t64` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-127039](https://nvd.nist.gov/vuln/detail/CVE-2026-127039) | UNKNOWN | `libgnutls30` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-127040](https://nvd.nist.gov/vuln/detail/CVE-2026-127040) | UNKNOWN | `libgnutls30` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-127231](https://nvd.nist.gov/vuln/detail/CVE-2026-127231) | UNKNOWN | `libgnutls30` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-127039](https://nvd.nist.gov/vuln/detail/CVE-2026-127039) | UNKNOWN | `libgnutls30t64` | unpatched · no fix | 5 images · v5.2 |
-| [CVE-2026-127040](https://nvd.nist.gov/vuln/detail/CVE-2026-127040) | UNKNOWN | `libgnutls30t64` | unpatched · no fix | 5 images · v5.2 |
-| [CVE-2026-127231](https://nvd.nist.gov/vuln/detail/CVE-2026-127231) | UNKNOWN | `libgnutls30t64` | unpatched · no fix | 5 images · v5.2 |
 | `TEMP-0000000-0A1CC5` | UNKNOWN | `libheif-plugin-aomenc` | unpatched · no fix | 4 images · v5.2 |
 | `TEMP-0000000-153207` | UNKNOWN | `libheif-plugin-aomenc` | unpatched · no fix | 4 images · v5.2 |
 | `TEMP-0000000-16F469` | UNKNOWN | `libheif-plugin-aomenc` | unpatched · no fix | 4 images · v5.2 |
@@ -2783,15 +2721,11 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | `TEMP-0000000-E83054` | UNKNOWN | `libheif1` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | `TEMP-0000000-F2B97A` | UNKNOWN | `libheif1` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | `TEMP-0000000-FDE8B2` | UNKNOWN | `libheif1` | unpatched · no fix | 12 images · v3.8, v4.2 |
-| [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libhsqldb1.8.0-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-104692](https://nvd.nist.gov/vuln/detail/CVE-2026-104692) | UNKNOWN | `libhsqldb1.8.0-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-33337](https://nvd.nist.gov/vuln/detail/CVE-2026-33337) | UNKNOWN | `libib-util` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-34232](https://nvd.nist.gov/vuln/detail/CVE-2026-34232) | UNKNOWN | `libib-util` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-35215](https://nvd.nist.gov/vuln/detail/CVE-2026-35215) | UNKNOWN | `libib-util` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-7580](https://nvd.nist.gov/vuln/detail/CVE-2026-7580) | UNKNOWN | `libimage-exiftool-perl` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-111136](https://nvd.nist.gov/vuln/detail/CVE-2026-111136) | UNKNOWN | `libinstpatch-1.0-2` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-129891](https://nvd.nist.gov/vuln/detail/CVE-2026-129891) | UNKNOWN | `libio-socket-ssl-perl` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-129892](https://nvd.nist.gov/vuln/detail/CVE-2026-129892) | UNKNOWN | `libio-socket-ssl-perl` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-129857](https://nvd.nist.gov/vuln/detail/CVE-2026-129857) | UNKNOWN | `libjxr-tools` | unpatched · no fix | 10 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-129858](https://nvd.nist.gov/vuln/detail/CVE-2026-129858) | UNKNOWN | `libjxr-tools` | unpatched · no fix | 10 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-129859](https://nvd.nist.gov/vuln/detail/CVE-2026-129859) | UNKNOWN | `libjxr-tools` | unpatched · no fix | 10 images · v3.8, v4.2, v5.2 |
@@ -2804,7 +2738,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-129858](https://nvd.nist.gov/vuln/detail/CVE-2026-129858) | UNKNOWN | `libjxr0t64` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-129859](https://nvd.nist.gov/vuln/detail/CVE-2026-129859) | UNKNOWN | `libjxr0t64` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-129860](https://nvd.nist.gov/vuln/detail/CVE-2026-129860) | UNKNOWN | `libjxr0t64` | unpatched · no fix | 4 images · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `liblibreoffice-java` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `liblibreoffice-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `liblibreoffice-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `liblibreoffice-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3054,6 +2987,7 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-111271](https://nvd.nist.gov/vuln/detail/CVE-2026-111271) | UNKNOWN | `libmodplug1` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-133491](https://nvd.nist.gov/vuln/detail/CVE-2026-133491) | UNKNOWN | `libmodplug1` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-75904](https://nvd.nist.gov/vuln/detail/CVE-2026-75904) | UNKNOWN | `libmodplug1` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
+| `TEMP-0000000-789963` | UNKNOWN | `libopenexr-3-1-30` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | `TEMP-1153269-522F63` | UNKNOWN | `libopenjp2-7` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-40558](https://nvd.nist.gov/vuln/detail/CVE-2026-40558) | UNKNOWN | `libperl5.36` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-40558](https://nvd.nist.gov/vuln/detail/CVE-2026-40558) | UNKNOWN | `libperl5.40` | unpatched · no fix | 5 images · v5.2 |
@@ -3067,19 +3001,13 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135738](https://nvd.nist.gov/vuln/detail/CVE-2026-135738) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135740](https://nvd.nist.gov/vuln/detail/CVE-2026-135740) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135742](https://nvd.nist.gov/vuln/detail/CVE-2026-135742) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `libpython3.11` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `libpython3.11` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `libpython3.11-minimal` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `libpython3.11-minimal` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `libpython3.11-stdlib` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `libpython3.11-stdlib` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `libpython3.13` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `libpython3.13` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `libpython3.13-minimal` | unpatched · no fix | 2 images · v5.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `libpython3.13-minimal` | unpatched · no fix | 2 images · v5.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `libpython3.13-stdlib` | unpatched · no fix | 2 images · v5.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `libpython3.13-stdlib` | unpatched · no fix | 2 images · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-137905](https://nvd.nist.gov/vuln/detail/CVE-2026-137905) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137906](https://nvd.nist.gov/vuln/detail/CVE-2026-137906) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137907](https://nvd.nist.gov/vuln/detail/CVE-2026-137907) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137908](https://nvd.nist.gov/vuln/detail/CVE-2026-137908) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137909](https://nvd.nist.gov/vuln/detail/CVE-2026-137909) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137910](https://nvd.nist.gov/vuln/detail/CVE-2026-137910) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137911](https://nvd.nist.gov/vuln/detail/CVE-2026-137911) | UNKNOWN | `libpostproc58` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3103,7 +3031,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-base` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-base` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-base` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-base` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3127,7 +3054,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-base` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-base` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-base` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-base-core` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-base-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-base-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-base-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3151,7 +3077,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-base-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-base-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-base-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-base-drivers` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-base-drivers` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-base-drivers` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-base-drivers` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3175,7 +3100,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-base-drivers` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-base-drivers` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-base-drivers` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-calc` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-calc` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-calc` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-calc` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3199,7 +3123,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-calc` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-calc` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-calc` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-common` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3223,7 +3146,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-core` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3247,7 +3169,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-core` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-draw` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-draw` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-draw` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-draw` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3271,7 +3192,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-draw` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-draw` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-draw` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-impress` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-impress` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-impress` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-impress` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3295,7 +3215,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-impress` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-impress` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-impress` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-java-common` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-java-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-java-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-java-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3319,7 +3238,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-java-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-java-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-java-common` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-math` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-math` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-math` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-math` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3343,7 +3261,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-math` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-math` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-math` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-nlpsolver` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-nlpsolver` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-nlpsolver` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-nlpsolver` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3367,7 +3284,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-nlpsolver` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-nlpsolver` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-nlpsolver` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-report-builder` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-report-builder` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-report-builder` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-report-builder` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3391,7 +3307,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-report-builder` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-report-builder` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-report-builder` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-report-builder-bin` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-report-builder-bin` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-report-builder-bin` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-report-builder-bin` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3415,7 +3330,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-report-builder-bin` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-report-builder-bin` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-report-builder-bin` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-script-provider-bsh` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-script-provider-bsh` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-script-provider-bsh` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-script-provider-bsh` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3439,7 +3353,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-script-provider-bsh` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-script-provider-bsh` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-script-provider-bsh` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-script-provider-js` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-script-provider-js` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-script-provider-js` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-script-provider-js` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3463,7 +3376,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-script-provider-js` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-script-provider-js` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-script-provider-js` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-script-provider-python` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-script-provider-python` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-script-provider-python` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-script-provider-python` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3487,7 +3399,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-script-provider-python` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-script-provider-python` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-script-provider-python` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-sdbc-firebird` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-sdbc-firebird` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-sdbc-firebird` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-sdbc-firebird` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3511,7 +3422,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-sdbc-firebird` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-sdbc-firebird` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-sdbc-firebird` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-sdbc-hsqldb` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-sdbc-hsqldb` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-sdbc-hsqldb` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-sdbc-hsqldb` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3535,7 +3445,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-sdbc-hsqldb` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-sdbc-hsqldb` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-sdbc-hsqldb` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-sdbc-mysql` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-sdbc-mysql` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-sdbc-mysql` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-sdbc-mysql` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3559,7 +3468,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-sdbc-mysql` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-sdbc-mysql` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-sdbc-mysql` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-sdbc-postgresql` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-sdbc-postgresql` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-sdbc-postgresql` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-sdbc-postgresql` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3583,7 +3491,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-sdbc-postgresql` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-sdbc-postgresql` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-sdbc-postgresql` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-style-colibre` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-style-colibre` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-style-colibre` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-style-colibre` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3607,15 +3514,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-style-colibre` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-style-colibre` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-style-colibre` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-uiconfig-base` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-uiconfig-calc` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-uiconfig-common` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-uiconfig-draw` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-uiconfig-impress` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-uiconfig-math` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-uiconfig-report-builder` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-uiconfig-writer` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-wiki-publisher` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-wiki-publisher` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-wiki-publisher` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-wiki-publisher` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3639,7 +3537,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libreoffice-wiki-publisher` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libreoffice-wiki-publisher` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libreoffice-wiki-publisher` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libreoffice-writer` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libreoffice-writer` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libreoffice-writer` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libreoffice-writer` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3680,6 +3577,13 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135738](https://nvd.nist.gov/vuln/detail/CVE-2026-135738) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135740](https://nvd.nist.gov/vuln/detail/CVE-2026-135740) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135742](https://nvd.nist.gov/vuln/detail/CVE-2026-135742) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137905](https://nvd.nist.gov/vuln/detail/CVE-2026-137905) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137906](https://nvd.nist.gov/vuln/detail/CVE-2026-137906) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137907](https://nvd.nist.gov/vuln/detail/CVE-2026-137907) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137908](https://nvd.nist.gov/vuln/detail/CVE-2026-137908) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137909](https://nvd.nist.gov/vuln/detail/CVE-2026-137909) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137910](https://nvd.nist.gov/vuln/detail/CVE-2026-137910) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137911](https://nvd.nist.gov/vuln/detail/CVE-2026-137911) | UNKNOWN | `libswresample5` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125203](https://nvd.nist.gov/vuln/detail/CVE-2026-125203) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125259](https://nvd.nist.gov/vuln/detail/CVE-2026-125259) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-125267](https://nvd.nist.gov/vuln/detail/CVE-2026-125267) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
@@ -3690,7 +3594,13 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-135738](https://nvd.nist.gov/vuln/detail/CVE-2026-135738) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135740](https://nvd.nist.gov/vuln/detail/CVE-2026-135740) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-135742](https://nvd.nist.gov/vuln/detail/CVE-2026-135742) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-cppu3` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-137905](https://nvd.nist.gov/vuln/detail/CVE-2026-137905) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137906](https://nvd.nist.gov/vuln/detail/CVE-2026-137906) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137907](https://nvd.nist.gov/vuln/detail/CVE-2026-137907) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137908](https://nvd.nist.gov/vuln/detail/CVE-2026-137908) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137909](https://nvd.nist.gov/vuln/detail/CVE-2026-137909) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137910](https://nvd.nist.gov/vuln/detail/CVE-2026-137910) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
+| [CVE-2026-137911](https://nvd.nist.gov/vuln/detail/CVE-2026-137911) | UNKNOWN | `libswscale8` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libuno-cppu3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libuno-cppu3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libuno-cppu3` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3714,8 +3624,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libuno-cppu3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libuno-cppu3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libuno-cppu3` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-cppu3t64` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-cppuhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libuno-cppuhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libuno-cppuhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libuno-cppuhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3739,8 +3647,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libuno-cppuhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libuno-cppuhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libuno-cppuhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-cppuhelpergcc3-3t64` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-purpenvhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libuno-purpenvhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libuno-purpenvhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libuno-purpenvhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3764,8 +3670,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libuno-purpenvhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libuno-purpenvhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libuno-purpenvhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-purpenvhelpergcc3-3t64` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-sal3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libuno-sal3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libuno-sal3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libuno-sal3` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3789,8 +3693,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libuno-sal3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libuno-sal3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libuno-sal3` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-sal3t64` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-salhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libuno-salhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libuno-salhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libuno-salhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3814,8 +3716,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `libuno-salhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `libuno-salhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `libuno-salhelpergcc3-3` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libuno-salhelpergcc3-3t64` | unpatched · no fix | 1 image · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `libunoloader-java` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `libunoloader-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `libunoloader-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `libunoloader-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3859,7 +3759,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-40558](https://nvd.nist.gov/vuln/detail/CVE-2026-40558) | UNKNOWN | `perl-base` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-40558](https://nvd.nist.gov/vuln/detail/CVE-2026-40558) | UNKNOWN | `perl-modules-5.36` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-40558](https://nvd.nist.gov/vuln/detail/CVE-2026-40558) | UNKNOWN | `perl-modules-5.40` | unpatched · no fix | 5 images · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `python3-uno` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `python3-uno` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `python3-uno` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `python3-uno` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3883,15 +3782,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `python3-uno` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `python3-uno` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `python3-uno` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `python3.11` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `python3.11` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `python3.11-minimal` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `python3.11-minimal` | unpatched · no fix | 6 images · v3.8, v4.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `python3.13` | unpatched · no fix | 2 images · v5.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `python3.13` | unpatched · no fix | 2 images · v5.2 |
-| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | UNKNOWN | `python3.13-minimal` | unpatched · no fix | 2 images · v5.2 |
-| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | UNKNOWN | `python3.13-minimal` | unpatched · no fix | 2 images · v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `uno-libs-private` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `uno-libs-private` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `uno-libs-private` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `uno-libs-private` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3916,7 +3806,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `uno-libs-private` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `uno-libs-private` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | `TEMP-1153750-98581D` | UNKNOWN | `unzip` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `ure` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `ure` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `ure` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `ure` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -3940,7 +3829,6 @@ _Generated 2026-11-27 02:48 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-97894](https://nvd.nist.gov/vuln/detail/CVE-2026-97894) | UNKNOWN | `ure` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-97999](https://nvd.nist.gov/vuln/detail/CVE-2026-97999) | UNKNOWN | `ure` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-98100](https://nvd.nist.gov/vuln/detail/CVE-2026-98100) | UNKNOWN | `ure` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-100101](https://nvd.nist.gov/vuln/detail/CVE-2026-100101) | UNKNOWN | `ure-java` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-101351](https://nvd.nist.gov/vuln/detail/CVE-2026-101351) | UNKNOWN | `ure-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101352](https://nvd.nist.gov/vuln/detail/CVE-2026-101352) | UNKNOWN | `ure-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | UNKNOWN | `ure-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
