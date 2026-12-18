@@ -1,6 +1,6 @@
 # Known CVEs & hardening report
 
-_Generated 2026-12-17 17:41 UTC._
+_Generated 2026-12-18 02:48 UTC._
 
 Per published **stable release image**: known CVEs from a full Trivy scan (all
 severities, OS + library packages, unfixable CVEs included). **Development / rolling
@@ -8,7 +8,7 @@ tags (`*-dev`) are not covered** -- they are plain-only and never Copa-patched.
 
 ## Hardening outcome
 
-**No fixable CVE was available upstream for any image in this run.** Debian ships no fix for any of the 1394 distinct CVEs found, so Copa had nothing to patch.
+**No fixable CVE was available upstream for any image in this run.** Debian ships no fix for any of the 1409 distinct CVEs found, so Copa had nothing to patch.
  Some images have no `-hardened` tag this run (the severity gate failed or hardening was disabled); their rows are marked `unpatched`.
 
 **Status legend:** `fixed` = Copa patched it (old → new version) · `residual` = still
@@ -19,14 +19,14 @@ present in the hardened image · `unpatched` = no hardened image was produced.
 | Severity | Distinct CVEs | Tabulated rows |
 |----------|---------------|----------------|
 | CRITICAL | 27 | 49 |
-| HIGH | 237 | 835 |
-| MEDIUM | 551 | 2623 |
+| HIGH | 239 | 843 |
+| MEDIUM | 557 | 2656 |
 | LOW | 434 | 1923 |
-| UNKNOWN | 146 | 1266 |
+| UNKNOWN | 153 | 1293 |
 
 ## Not tabulated
 
-**930 `linux-libc-dev` rows (930 distinct CVEs) are excluded from the tables.** These are Linux kernel *header* CVEs. A container runs on the host kernel, so they are not reachable inside these images. They remain in `cve-data.json`, uploaded as the `cve-report-json` artifact on the release run.
+**931 `linux-libc-dev` rows (931 distinct CVEs) are excluded from the tables.** These are Linux kernel *header* CVEs. A container runs on the host kernel, so they are not reachable inside these images. They remain in `cve-data.json`, uploaded as the `cve-report-json` artifact on the release run.
 
 ## CVEs by variant
 
@@ -35,10 +35,10 @@ carries the CVE surface, and therefore which one to pick if you do not need its 
 
 | Variant | Distinct CVEs | Image builds |
 |---------|---------------|--------------|
-| `max` | 1343 | 8 |
-| `supervisord` | 1066 | 8 |
-| `debug` | 982 | 8 |
-| `default` | 982 | 8 |
+| `max` | 1358 | 8 |
+| `supervisord` | 1082 | 8 |
+| `debug` | 998 | 8 |
+| `default` | 998 | 8 |
 | `min` | 381 | 8 |
 
 ## Most-affected packages
@@ -64,48 +64,48 @@ the detail tables. Both describe the same rows._
 
 | Image | Arch | CRIT | HIGH | MED | LOW | UNK | Fixable | Hardening | Plain digest |
 |-------|------|------|------|-----|-----|-----|---------|-----------|--------------|
-| `php8.2-debug-v3.8` | amd64 | 19 | 299 | 1215 | 719 | 102 | 0 | not-produced | `2fa2708251ec` |
-| `php8.2-debug-v3.8` | arm64 | 19 | 299 | 1214 | 719 | 102 | 0 | not-produced | `a0cc155a1f99` |
-| `php8.2-max-v3.8` | amd64 | 43 | 699 | 2378 | 1023 | 963 | 0 | not-produced | `d09c5dea82d2` |
-| `php8.2-max-v3.8` | arm64 | 43 | 698 | 2371 | 1019 | 958 | 0 | not-produced | `0d997f14973c` |
-| `php8.2-min-v3.8` | amd64 | 5 | 173 | 805 | 387 | 38 | 0 | not-produced | `c1a98bae44f3` |
-| `php8.2-min-v3.8` | arm64 | 5 | 173 | 805 | 387 | 38 | 0 | not-produced | `22183ba49385` |
-| `php8.2-supervisord-v3.8` | amd64 | 23 | 315 | 1296 | 759 | 102 | 0 | not-produced | `1f801b128de5` |
-| `php8.2-supervisord-v3.8` | arm64 | 23 | 315 | 1295 | 759 | 102 | 0 | not-produced | `c7aedb5bac14` |
-| `php8.2-v3.8` | amd64 | 19 | 299 | 1215 | 719 | 102 | 0 | not-produced | `1fff4d73b057` |
-| `php8.2-v3.8` | arm64 | 19 | 299 | 1214 | 719 | 102 | 0 | not-produced | `4ba100c41ae0` |
-| `php8.3-debug-v3.8` | amd64 | 19 | 299 | 1215 | 719 | 102 | 0 | not-produced | `bcc35238a062` |
-| `php8.3-debug-v3.8` | arm64 | 19 | 299 | 1214 | 719 | 102 | 0 | not-produced | `b962f681055a` |
-| `php8.3-max-v3.8` | amd64 | 43 | 699 | 2378 | 1023 | 963 | 0 | not-produced | `d313b76b9f2e` |
-| `php8.3-max-v3.8` | arm64 | 43 | 698 | 2371 | 1019 | 958 | 0 | not-produced | `b7d5ec8f56fe` |
-| `php8.3-min-v3.8` | amd64 | 5 | 173 | 805 | 387 | 38 | 0 | not-produced | `40abcf0db566` |
-| `php8.3-min-v3.8` | arm64 | 5 | 173 | 805 | 387 | 38 | 0 | not-produced | `dd512f275a0c` |
-| `php8.3-supervisord-v3.8` | amd64 | 23 | 315 | 1296 | 759 | 102 | 0 | not-produced | `24ee39037701` |
-| `php8.3-supervisord-v3.8` | arm64 | 23 | 315 | 1295 | 759 | 102 | 0 | not-produced | `94493ce1894d` |
-| `php8.3-v3.8` | amd64 | 19 | 299 | 1215 | 719 | 102 | 0 | not-produced | `317097aa848d` |
-| `php8.3-v3.8` | arm64 | 19 | 299 | 1214 | 719 | 102 | 0 | not-produced | `16253333f20c` |
-| `php8.4-debug-v4.2` | amd64 | 19 | 363 | 1288 | 789 | 154 | 0 | not-produced | `893077ae8eec` |
-| `php8.4-debug-v4.2` | arm64 | 19 | 363 | 1287 | 789 | 154 | 0 | not-produced | `2dfb5c0fb71e` |
-| `php8.4-max-v4.2` | amd64 | 43 | 719 | 2399 | 1045 | 979 | 0 | not-produced | `d0de584674a6` |
-| `php8.4-max-v4.2` | arm64 | 43 | 718 | 2392 | 1041 | 974 | 0 | not-produced | `bc2c1db6a63e` |
-| `php8.4-min-v4.2` | amd64 | 5 | 173 | 805 | 387 | 38 | 0 | not-produced | `8b21c0fad28e` |
-| `php8.4-min-v4.2` | arm64 | 5 | 173 | 805 | 387 | 38 | 0 | not-produced | `53b65a3df6e6` |
-| `php8.4-supervisord-v4.2` | amd64 | 23 | 379 | 1369 | 829 | 154 | 0 | not-produced | `9b474ad8b5f0` |
-| `php8.4-supervisord-v4.2` | arm64 | 23 | 379 | 1368 | 829 | 154 | 0 | not-produced | `b53d06f832c2` |
-| `php8.4-v4.2` | amd64 | 19 | 363 | 1288 | 789 | 154 | 0 | not-produced | `1a6fa6c80930` |
-| `php8.4-v4.2` | arm64 | 19 | 363 | 1287 | 789 | 154 | 0 | not-produced | `2b14ad2b2f2b` |
-| `php8.5-debug-v5.2` | amd64 | 5 | 227 | 1099 | 1319 | 349 | 0 | not-produced | `69fe2f76b41b` |
-| `php8.5-debug-v5.2` | arm64 | 5 | 227 | 1093 | 1318 | 349 | 0 | not-produced | `3af7ffa08a62` |
-| `php8.5-max-v5.2` | amd64 | 26 | 463 | 1473 | 1496 | 409 | 0 | not-produced | `e4836b01415e` |
-| `php8.5-max-v5.2` | arm64 | 26 | 463 | 1467 | 1495 | 409 | 0 | not-produced | `dda97a4c86aa` |
-| `php8.5-min-v5.2` | amd64 | 2 | 97 | 537 | 887 | 55 | 0 | not-produced | `9a58dfb051d8` |
-| `php8.5-min-v5.2` | arm64 | 2 | 97 | 531 | 886 | 55 | 0 | not-produced | `fc5bd1fcbae8` |
-| `php8.5-supervisord-v5.2` | amd64 | 5 | 248 | 1171 | 1346 | 349 | 0 | not-produced | `a51110f60e77` |
-| `php8.5-supervisord-v5.2` | arm64 | 5 | 248 | 1165 | 1345 | 349 | 0 | not-produced | `44dbf422b987` |
-| `php8.5-v5.2` | amd64 | 5 | 227 | 1099 | 1319 | 349 | 0 | not-produced | `abcb45b9c6b2` |
-| `php8.5-v5.2` | arm64 | 5 | 227 | 1093 | 1318 | 349 | 0 | not-produced | `8c87dbb36c26` |
+| `php8.2-debug-v3.8` | amd64 | 19 | 302 | 1242 | 719 | 132 | 0 | not-produced | `d1caf95c3bcb` |
+| `php8.2-debug-v3.8` | arm64 | 19 | 302 | 1241 | 719 | 132 | 0 | not-produced | `b397b55ec6dd` |
+| `php8.2-max-v3.8` | amd64 | 43 | 703 | 2405 | 1023 | 992 | 0 | not-produced | `822bd049fc99` |
+| `php8.2-max-v3.8` | arm64 | 43 | 702 | 2398 | 1019 | 987 | 0 | not-produced | `5f39381e7206` |
+| `php8.2-min-v3.8` | amd64 | 5 | 176 | 813 | 387 | 27 | 0 | not-produced | `1f12e7ab1d60` |
+| `php8.2-min-v3.8` | arm64 | 5 | 176 | 813 | 387 | 27 | 0 | not-produced | `8cf4c3906f84` |
+| `php8.2-supervisord-v3.8` | amd64 | 23 | 318 | 1323 | 759 | 132 | 0 | not-produced | `95060210a887` |
+| `php8.2-supervisord-v3.8` | arm64 | 23 | 318 | 1322 | 759 | 132 | 0 | not-produced | `4afcfcd2d92f` |
+| `php8.2-v3.8` | amd64 | 19 | 302 | 1242 | 719 | 132 | 0 | not-produced | `bae6185da418` |
+| `php8.2-v3.8` | arm64 | 19 | 302 | 1241 | 719 | 132 | 0 | not-produced | `34af88afc080` |
+| `php8.3-debug-v3.8` | amd64 | 19 | 302 | 1242 | 719 | 132 | 0 | not-produced | `8a405f3109ab` |
+| `php8.3-debug-v3.8` | arm64 | 19 | 302 | 1241 | 719 | 132 | 0 | not-produced | `6178abd314d5` |
+| `php8.3-max-v3.8` | amd64 | 43 | 703 | 2405 | 1023 | 992 | 0 | not-produced | `c1fb9ce33bb9` |
+| `php8.3-max-v3.8` | arm64 | 43 | 702 | 2398 | 1019 | 987 | 0 | not-produced | `6a38c68002ee` |
+| `php8.3-min-v3.8` | amd64 | 5 | 176 | 813 | 387 | 27 | 0 | not-produced | `e6425e54f643` |
+| `php8.3-min-v3.8` | arm64 | 5 | 176 | 813 | 387 | 27 | 0 | not-produced | `30e2b1a9d018` |
+| `php8.3-supervisord-v3.8` | amd64 | 23 | 318 | 1323 | 759 | 132 | 0 | not-produced | `6abd642596c1` |
+| `php8.3-supervisord-v3.8` | arm64 | 23 | 318 | 1322 | 759 | 132 | 0 | not-produced | `c3d9b9c2a322` |
+| `php8.3-v3.8` | amd64 | 19 | 302 | 1242 | 719 | 132 | 0 | not-produced | `fa834030a679` |
+| `php8.3-v3.8` | arm64 | 19 | 302 | 1241 | 719 | 132 | 0 | not-produced | `9f16f2c70f44` |
+| `php8.4-debug-v4.2` | amd64 | 19 | 366 | 1315 | 789 | 184 | 0 | not-produced | `11bb5f6c11a3` |
+| `php8.4-debug-v4.2` | arm64 | 19 | 366 | 1314 | 789 | 184 | 0 | not-produced | `b70b0e59076d` |
+| `php8.4-max-v4.2` | amd64 | 43 | 723 | 2426 | 1045 | 1008 | 0 | not-produced | `58564047c360` |
+| `php8.4-max-v4.2` | arm64 | 43 | 722 | 2419 | 1041 | 1003 | 0 | not-produced | `aa85d9885f21` |
+| `php8.4-min-v4.2` | amd64 | 5 | 176 | 813 | 387 | 27 | 0 | not-produced | `ef7079801466` |
+| `php8.4-min-v4.2` | arm64 | 5 | 176 | 813 | 387 | 27 | 0 | not-produced | `9d6ae137a117` |
+| `php8.4-supervisord-v4.2` | amd64 | 23 | 382 | 1396 | 829 | 184 | 0 | not-produced | `ac0071379777` |
+| `php8.4-supervisord-v4.2` | arm64 | 23 | 382 | 1395 | 829 | 184 | 0 | not-produced | `23e39c52a8fd` |
+| `php8.4-v4.2` | amd64 | 19 | 366 | 1315 | 789 | 184 | 0 | not-produced | `e7c6f2a9af86` |
+| `php8.4-v4.2` | arm64 | 19 | 366 | 1314 | 789 | 184 | 0 | not-produced | `ccc9116b4727` |
+| `php8.5-debug-v5.2` | amd64 | 5 | 229 | 1125 | 1320 | 329 | 0 | not-produced | `9e94f6f67eaa` |
+| `php8.5-debug-v5.2` | arm64 | 5 | 229 | 1119 | 1319 | 329 | 0 | not-produced | `7e7e378dd56d` |
+| `php8.5-max-v5.2` | amd64 | 26 | 473 | 1495 | 1497 | 384 | 0 | not-produced | `8d20de20a1d4` |
+| `php8.5-max-v5.2` | arm64 | 26 | 473 | 1489 | 1496 | 384 | 0 | not-produced | `052f60bbdd70` |
+| `php8.5-min-v5.2` | amd64 | 2 | 99 | 562 | 888 | 27 | 0 | not-produced | `a45e2f3cdde2` |
+| `php8.5-min-v5.2` | arm64 | 2 | 99 | 556 | 887 | 27 | 0 | not-produced | `91309cc09d51` |
+| `php8.5-supervisord-v5.2` | amd64 | 5 | 250 | 1197 | 1347 | 329 | 0 | not-produced | `8d40ace9ff65` |
+| `php8.5-supervisord-v5.2` | arm64 | 5 | 250 | 1191 | 1346 | 329 | 0 | not-produced | `69b4dab82f61` |
+| `php8.5-v5.2` | amd64 | 5 | 229 | 1125 | 1320 | 329 | 0 | not-produced | `c5039e2ddb9d` |
+| `php8.5-v5.2` | arm64 | 5 | 229 | 1119 | 1319 | 329 | 0 | not-produced | `2a24787df7f4` |
 
-_`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as published**: unlike the tabulated counts earlier in this report they still include the 930 un-tabulated `linux-libc-dev` rows, so they intentionally exceed every tabulated count above. A `CRIT`/`HIGH` here with no matching row in any detail table is a kernel-header CVE -- see **Not tabulated** above. `Fixable` is also measured across both OS and library packages, wider than the OS-packages-only scope of the scan that feeds Copa -- severity plays no part in that difference._
+_`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as published**: unlike the tabulated counts earlier in this report they still include the 931 un-tabulated `linux-libc-dev` rows, so they intentionally exceed every tabulated count above. A `CRIT`/`HIGH` here with no matching row in any detail table is a kernel-header CVE -- see **Not tabulated** above. `Fixable` is also measured across both OS and library packages, wider than the OS-packages-only scope of the scan that feeds Copa -- severity plays no part in that difference._
 
 ## Critical & high severity
 
@@ -197,14 +197,19 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-24882](https://nvd.nist.gov/vuln/detail/CVE-2026-24882) | HIGH | `gpgsm` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-24882](https://nvd.nist.gov/vuln/detail/CVE-2026-24882) | HIGH | `gpgv` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-145195](https://nvd.nist.gov/vuln/detail/CVE-2026-145195) | HIGH | `gstreamer1.0-gl` | unpatched · no fix | 1 image · v5.2 |
+| [CVE-2026-145198](https://nvd.nist.gov/vuln/detail/CVE-2026-145198) | HIGH | `gstreamer1.0-gl` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-86476](https://nvd.nist.gov/vuln/detail/CVE-2026-86476) | HIGH | `gstreamer1.0-gl` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-135215](https://nvd.nist.gov/vuln/detail/CVE-2026-135215) | HIGH | `gstreamer1.0-plugins-bad` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-135217](https://nvd.nist.gov/vuln/detail/CVE-2026-135217) | HIGH | `gstreamer1.0-plugins-bad` | unpatched · no fix | 1 image · v5.2 |
+| [CVE-2026-145196](https://nvd.nist.gov/vuln/detail/CVE-2026-145196) | HIGH | `gstreamer1.0-plugins-bad` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-145195](https://nvd.nist.gov/vuln/detail/CVE-2026-145195) | HIGH | `gstreamer1.0-plugins-base` | unpatched · no fix | 1 image · v5.2 |
+| [CVE-2026-145198](https://nvd.nist.gov/vuln/detail/CVE-2026-145198) | HIGH | `gstreamer1.0-plugins-base` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-86476](https://nvd.nist.gov/vuln/detail/CVE-2026-86476) | HIGH | `gstreamer1.0-plugins-base` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-135214](https://nvd.nist.gov/vuln/detail/CVE-2026-135214) | HIGH | `gstreamer1.0-plugins-good` | unpatched · no fix | 1 image · v5.2 |
+| [CVE-2026-145199](https://nvd.nist.gov/vuln/detail/CVE-2026-145199) | HIGH | `gstreamer1.0-plugins-good` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-19389](https://nvd.nist.gov/vuln/detail/CVE-2026-19389) | HIGH | `gstreamer1.0-plugins-ugly` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-145195](https://nvd.nist.gov/vuln/detail/CVE-2026-145195) | HIGH | `gstreamer1.0-x` | unpatched · no fix | 1 image · v5.2 |
+| [CVE-2026-145198](https://nvd.nist.gov/vuln/detail/CVE-2026-145198) | HIGH | `gstreamer1.0-x` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-86476](https://nvd.nist.gov/vuln/detail/CVE-2026-86476) | HIGH | `gstreamer1.0-x` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-41992](https://nvd.nist.gov/vuln/detail/CVE-2026-41992) | HIGH | `gzip` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-140360](https://nvd.nist.gov/vuln/detail/CVE-2026-140360) | HIGH | `imagemagick` | unpatched · no fix | 8 images · v4.2, v5.2 |
@@ -475,12 +480,16 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-145195](https://nvd.nist.gov/vuln/detail/CVE-2026-145195) | HIGH | `libgstreamer-gl1.0-0` | unpatched · no fix | 1 image · v5.2 |
+| [CVE-2026-145198](https://nvd.nist.gov/vuln/detail/CVE-2026-145198) | HIGH | `libgstreamer-gl1.0-0` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-86476](https://nvd.nist.gov/vuln/detail/CVE-2026-86476) | HIGH | `libgstreamer-gl1.0-0` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-135215](https://nvd.nist.gov/vuln/detail/CVE-2026-135215) | HIGH | `libgstreamer-plugins-bad1.0-0` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-135217](https://nvd.nist.gov/vuln/detail/CVE-2026-135217) | HIGH | `libgstreamer-plugins-bad1.0-0` | unpatched · no fix | 1 image · v5.2 |
+| [CVE-2026-145196](https://nvd.nist.gov/vuln/detail/CVE-2026-145196) | HIGH | `libgstreamer-plugins-bad1.0-0` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-145195](https://nvd.nist.gov/vuln/detail/CVE-2026-145195) | HIGH | `libgstreamer-plugins-base1.0-0` | unpatched · no fix | 1 image · v5.2 |
+| [CVE-2026-145198](https://nvd.nist.gov/vuln/detail/CVE-2026-145198) | HIGH | `libgstreamer-plugins-base1.0-0` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-86476](https://nvd.nist.gov/vuln/detail/CVE-2026-86476) | HIGH | `libgstreamer-plugins-base1.0-0` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-125704](https://nvd.nist.gov/vuln/detail/CVE-2026-125704) | HIGH | `libgstreamer1.0-0` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-145199](https://nvd.nist.gov/vuln/detail/CVE-2026-145199) | HIGH | `libgstreamer1.0-0` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193) | HIGH | `libharfbuzz-icu0` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2023-25193](https://nvd.nist.gov/vuln/detail/CVE-2023-25193) | HIGH | `libharfbuzz0b` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-14741](https://nvd.nist.gov/vuln/detail/CVE-2026-14741) | HIGH | `libhttp-date-perl` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
@@ -878,7 +887,6 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2023-52355](https://nvd.nist.gov/vuln/detail/CVE-2023-52355) | HIGH | `libtiff6` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-52490](https://nvd.nist.gov/vuln/detail/CVE-2026-52490) | HIGH | `libtiff6` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2025-69720](https://nvd.nist.gov/vuln/detail/CVE-2025-69720) | HIGH | `libtinfo6` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-146431](https://nvd.nist.gov/vuln/detail/CVE-2026-146431) | HIGH | `libtomcrypt1` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-16742](https://nvd.nist.gov/vuln/detail/CVE-2026-16742) | HIGH | `libudev1` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-129515](https://nvd.nist.gov/vuln/detail/CVE-2026-129515) | HIGH | `libunbound8` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-35501](https://nvd.nist.gov/vuln/detail/CVE-2026-35501) | HIGH | `libunbound8` | unpatched · no fix | 3 images · v3.8, v4.2 |
