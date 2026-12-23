@@ -1,6 +1,6 @@
 # Known CVEs & hardening report
 
-_Generated 2026-12-21 02:47 UTC._
+_Generated 2026-12-23 02:46 UTC._
 
 Per published **stable release image**: known CVEs from a full Trivy scan (all
 severities, OS + library packages, unfixable CVEs included). **Development / rolling
@@ -8,7 +8,7 @@ tags (`*-dev`) are not covered** -- they are plain-only and never Copa-patched.
 
 ## Hardening outcome
 
-**No fixable CVE was available upstream for any image in this run.** Debian ships no fix for any of the 1457 distinct CVEs found, so Copa had nothing to patch.
+**No fixable CVE was available upstream for any image in this run.** Debian ships no fix for any of the 1491 distinct CVEs found, so Copa had nothing to patch.
  Some images have no `-hardened` tag this run (the severity gate failed or hardening was disabled); their rows are marked `unpatched`.
 
 **Status legend:** `fixed` = Copa patched it (old → new version) · `residual` = still
@@ -18,15 +18,15 @@ present in the hardened image · `unpatched` = no hardened image was produced.
 
 | Severity | Distinct CVEs | Tabulated rows |
 |----------|---------------|----------------|
-| CRITICAL | 28 | 50 |
-| HIGH | 249 | 891 |
-| MEDIUM | 590 | 3026 |
-| LOW | 440 | 1930 |
-| UNKNOWN | 151 | 1020 |
+| CRITICAL | 27 | 49 |
+| HIGH | 241 | 904 |
+| MEDIUM | 589 | 3023 |
+| LOW | 439 | 1933 |
+| UNKNOWN | 196 | 1515 |
 
 ## Not tabulated
 
-**930 `linux-libc-dev` rows (930 distinct CVEs) are excluded from the tables.** These are Linux kernel *header* CVEs. A container runs on the host kernel, so they are not reachable inside these images. They remain in `cve-data.json`, uploaded as the `cve-report-json` artifact on the release run.
+**1366 `linux-libc-dev` rows (1366 distinct CVEs) are excluded from the tables.** These are Linux kernel *header* CVEs. A container runs on the host kernel, so they are not reachable inside these images. They remain in `cve-data.json`, uploaded as the `cve-report-json` artifact on the release run.
 
 ## CVEs by variant
 
@@ -35,26 +35,26 @@ carries the CVE surface, and therefore which one to pick if you do not need its 
 
 | Variant | Distinct CVEs | Image builds |
 |---------|---------------|--------------|
-| `max` | 1406 | 8 |
-| `supervisord` | 1110 | 8 |
-| `debug` | 1026 | 8 |
-| `default` | 1026 | 8 |
-| `min` | 394 | 8 |
+| `max` | 1440 | 8 |
+| `supervisord` | 1163 | 8 |
+| `debug` | 1079 | 8 |
+| `default` | 1079 | 8 |
+| `min` | 397 | 8 |
 
 ## Most-affected packages
 
 | Package | Distinct CVEs | Image builds affected |
 |---------|---------------|-----------------------|
-| `binutils` | 70 | 10 |
-| `binutils-aarch64-linux-gnu` | 70 | 5 |
-| `binutils-common` | 70 | 10 |
-| `binutils-x86-64-linux-gnu` | 70 | 5 |
-| `libbinutils` | 70 | 10 |
-| `libctf-nobfd0` | 70 | 10 |
-| `libctf0` | 70 | 10 |
-| `libgprofng0` | 70 | 10 |
-| `libsframe1` | 70 | 10 |
-| `curl` | 63 | 40 |
+| `ffmpeg` | 78 | 8 |
+| `libavcodec61` | 78 | 8 |
+| `libavdevice61` | 78 | 8 |
+| `libavfilter10` | 78 | 8 |
+| `libavformat61` | 78 | 8 |
+| `libavutil59` | 78 | 8 |
+| `libpostproc58` | 78 | 8 |
+| `libswresample5` | 78 | 8 |
+| `libswscale8` | 78 | 8 |
+| `imagemagick` | 71 | 16 |
 
 _"Image builds" counts each architecture separately (amd64 and arm64 of one tag are
 two builds), so these figures are larger than the arch-collapsed `Affects` column in
@@ -64,54 +64,53 @@ the detail tables. Both describe the same rows._
 
 | Image | Arch | CRIT | HIGH | MED | LOW | UNK | Fixable | Hardening | Plain digest |
 |-------|------|------|------|-----|-----|-----|---------|-----------|--------------|
-| `php8.2-debug-v3.8` | amd64 | 19 | 305 | 1304 | 722 | 76 | 0 | not-produced | `7f638d41e472` |
-| `php8.2-debug-v3.8` | arm64 | 19 | 305 | 1303 | 722 | 76 | 0 | not-produced | `01d224668e47` |
-| `php8.2-max-v3.8` | amd64 | 44 | 747 | 2769 | 1031 | 678 | 0 | not-produced | `08cee4b8e4bd` |
-| `php8.2-max-v3.8` | arm64 | 44 | 746 | 2762 | 1027 | 673 | 0 | not-produced | `ecba7feec507` |
-| `php8.2-min-v3.8` | amd64 | 5 | 180 | 824 | 385 | 24 | 0 | not-produced | `8b4a82423730` |
-| `php8.2-min-v3.8` | arm64 | 5 | 180 | 824 | 385 | 24 | 0 | not-produced | `796373a276a1` |
-| `php8.2-supervisord-v3.8` | amd64 | 23 | 321 | 1385 | 762 | 76 | 0 | not-produced | `f54008e64590` |
-| `php8.2-supervisord-v3.8` | arm64 | 23 | 321 | 1384 | 762 | 76 | 0 | not-produced | `91ddd8691c2f` |
-| `php8.2-v3.8` | amd64 | 19 | 305 | 1304 | 722 | 76 | 0 | not-produced | `fb8e23b19a3e` |
-| `php8.2-v3.8` | arm64 | 19 | 305 | 1303 | 722 | 76 | 0 | not-produced | `d9b6e335c2f4` |
-| `php8.3-debug-v3.8` | amd64 | 19 | 305 | 1304 | 722 | 76 | 0 | not-produced | `8cda968065ac` |
-| `php8.3-debug-v3.8` | arm64 | 19 | 305 | 1303 | 722 | 76 | 0 | not-produced | `618ee35dace6` |
-| `php8.3-max-v3.8` | amd64 | 44 | 747 | 2769 | 1031 | 678 | 0 | not-produced | `d3ba3144fff3` |
-| `php8.3-max-v3.8` | arm64 | 44 | 746 | 2762 | 1027 | 673 | 0 | not-produced | `acdc779e936d` |
-| `php8.3-min-v3.8` | amd64 | 5 | 180 | 824 | 385 | 24 | 0 | not-produced | `233589271cce` |
-| `php8.3-min-v3.8` | arm64 | 5 | 180 | 824 | 385 | 24 | 0 | not-produced | `123c1aaf8375` |
-| `php8.3-supervisord-v3.8` | amd64 | 23 | 321 | 1385 | 762 | 76 | 0 | not-produced | `9198d50d8107` |
-| `php8.3-supervisord-v3.8` | arm64 | 23 | 321 | 1384 | 762 | 76 | 0 | not-produced | `f89d0c046dab` |
-| `php8.3-v3.8` | amd64 | 19 | 305 | 1304 | 722 | 76 | 0 | not-produced | `c5b2eabd90f7` |
-| `php8.3-v3.8` | arm64 | 19 | 305 | 1303 | 722 | 76 | 0 | not-produced | `a78af02f8229` |
-| `php8.4-debug-v4.2` | amd64 | 19 | 369 | 1377 | 792 | 128 | 0 | not-produced | `4dd5d8571940` |
-| `php8.4-debug-v4.2` | arm64 | 19 | 369 | 1376 | 792 | 128 | 0 | not-produced | `4d6d6430c7b1` |
-| `php8.4-max-v4.2` | amd64 | 44 | 767 | 2790 | 1053 | 694 | 0 | not-produced | `77d6e68a7aa6` |
-| `php8.4-max-v4.2` | arm64 | 44 | 766 | 2783 | 1049 | 689 | 0 | not-produced | `d97b6ab7f97b` |
-| `php8.4-min-v4.2` | amd64 | 5 | 180 | 824 | 385 | 24 | 0 | not-produced | `9efbe15826f3` |
-| `php8.4-min-v4.2` | arm64 | 5 | 180 | 824 | 385 | 24 | 0 | not-produced | `f9c214738636` |
-| `php8.4-supervisord-v4.2` | amd64 | 23 | 385 | 1458 | 832 | 128 | 0 | not-produced | `84d878f044ef` |
-| `php8.4-supervisord-v4.2` | arm64 | 23 | 385 | 1457 | 832 | 128 | 0 | not-produced | `5354930c15b2` |
-| `php8.4-v4.2` | amd64 | 19 | 369 | 1377 | 792 | 128 | 0 | not-produced | `c3e223e19f1e` |
-| `php8.4-v4.2` | arm64 | 19 | 369 | 1376 | 792 | 128 | 0 | not-produced | `1bb850f8eaad` |
-| `php8.5-debug-v5.2` | amd64 | 5 | 233 | 1138 | 1319 | 360 | 0 | not-produced | `4fd86274cf31` |
-| `php8.5-debug-v5.2` | arm64 | 5 | 233 | 1132 | 1318 | 360 | 0 | not-produced | `ce1bf65a54c0` |
-| `php8.5-max-v5.2` | amd64 | 26 | 472 | 1513 | 1499 | 413 | 0 | not-produced | `1936158dd8ff` |
-| `php8.5-max-v5.2` | arm64 | 26 | 472 | 1507 | 1498 | 413 | 0 | not-produced | `efdad708179b` |
-| `php8.5-min-v5.2` | amd64 | 2 | 103 | 574 | 887 | 24 | 0 | not-produced | `5afc5cac52d1` |
-| `php8.5-min-v5.2` | arm64 | 2 | 103 | 568 | 886 | 24 | 0 | not-produced | `b559239ab13a` |
-| `php8.5-supervisord-v5.2` | amd64 | 5 | 254 | 1210 | 1346 | 360 | 0 | not-produced | `544287b08106` |
-| `php8.5-supervisord-v5.2` | arm64 | 5 | 254 | 1204 | 1345 | 360 | 0 | not-produced | `5c5699fcae43` |
-| `php8.5-v5.2` | amd64 | 5 | 233 | 1138 | 1319 | 360 | 0 | not-produced | `9b6004a72543` |
-| `php8.5-v5.2` | arm64 | 5 | 233 | 1132 | 1318 | 360 | 0 | not-produced | `6c2df0e10e50` |
+| `php8.2-debug-v3.8` | amd64 | 19 | 317 | 1303 | 729 | 419 | 0 | not-produced | `b8d22c923775` |
+| `php8.2-debug-v3.8` | arm64 | 19 | 317 | 1302 | 729 | 419 | 0 | not-produced | `2a90f3b647d7` |
+| `php8.2-max-v3.8` | amd64 | 43 | 759 | 2758 | 1036 | 1127 | 0 | not-produced | `2dcfa99a70f1` |
+| `php8.2-max-v3.8` | arm64 | 43 | 758 | 2751 | 1032 | 1122 | 0 | not-produced | `f96ac03fbdb9` |
+| `php8.2-min-v3.8` | amd64 | 5 | 192 | 818 | 390 | 370 | 0 | not-produced | `74bfbd557772` |
+| `php8.2-min-v3.8` | arm64 | 5 | 192 | 818 | 390 | 370 | 0 | not-produced | `06cf40bf1941` |
+| `php8.2-supervisord-v3.8` | amd64 | 23 | 333 | 1384 | 769 | 419 | 0 | not-produced | `9bf2e8af5d04` |
+| `php8.2-supervisord-v3.8` | arm64 | 23 | 333 | 1383 | 769 | 419 | 0 | not-produced | `4d599109b6b8` |
+| `php8.2-v3.8` | amd64 | 19 | 317 | 1303 | 729 | 419 | 0 | not-produced | `22c9116a17a3` |
+| `php8.2-v3.8` | arm64 | 19 | 317 | 1302 | 729 | 419 | 0 | not-produced | `ea0bf7fda2e0` |
+| `php8.3-debug-v3.8` | amd64 | 19 | 317 | 1303 | 729 | 419 | 0 | not-produced | `4651829d3b49` |
+| `php8.3-debug-v3.8` | arm64 | 19 | 317 | 1302 | 729 | 419 | 0 | not-produced | `16e9616b3bb1` |
+| `php8.3-max-v3.8` | amd64 | 43 | 759 | 2758 | 1036 | 1127 | 0 | not-produced | `440fb8b24253` |
+| `php8.3-max-v3.8` | arm64 | 43 | 758 | 2751 | 1032 | 1122 | 0 | not-produced | `4e8e84c29955` |
+| `php8.3-min-v3.8` | amd64 | 5 | 192 | 818 | 390 | 370 | 0 | not-produced | `a638750099b9` |
+| `php8.3-min-v3.8` | arm64 | 5 | 192 | 818 | 390 | 370 | 0 | not-produced | `dad06026ef2f` |
+| `php8.3-supervisord-v3.8` | amd64 | 23 | 333 | 1384 | 769 | 419 | 0 | not-produced | `7a3f5824ef5d` |
+| `php8.3-supervisord-v3.8` | arm64 | 23 | 333 | 1383 | 769 | 419 | 0 | not-produced | `cd0c81b0fed3` |
+| `php8.3-v3.8` | amd64 | 19 | 317 | 1303 | 729 | 419 | 0 | not-produced | `6c13fb13c3e5` |
+| `php8.3-v3.8` | arm64 | 19 | 317 | 1302 | 729 | 419 | 0 | not-produced | `1f005d898b26` |
+| `php8.4-debug-v4.2` | amd64 | 19 | 381 | 1376 | 799 | 633 | 0 | not-produced | `9bcd4a8d26a6` |
+| `php8.4-debug-v4.2` | arm64 | 19 | 381 | 1375 | 799 | 633 | 0 | not-produced | `031702cf0557` |
+| `php8.4-max-v4.2` | amd64 | 43 | 779 | 2779 | 1058 | 1197 | 0 | not-produced | `110ac826ed84` |
+| `php8.4-max-v4.2` | arm64 | 43 | 778 | 2772 | 1054 | 1192 | 0 | not-produced | `9440639f4fb7` |
+| `php8.4-min-v4.2` | amd64 | 5 | 192 | 818 | 390 | 370 | 0 | not-produced | `2d445c38fdce` |
+| `php8.4-min-v4.2` | arm64 | 5 | 192 | 818 | 390 | 370 | 0 | not-produced | `1e1d826936ca` |
+| `php8.4-supervisord-v4.2` | amd64 | 23 | 397 | 1457 | 839 | 633 | 0 | not-produced | `0ff9fbefb357` |
+| `php8.4-supervisord-v4.2` | arm64 | 23 | 397 | 1456 | 839 | 633 | 0 | not-produced | `6b43ddccfe7e` |
+| `php8.4-v4.2` | amd64 | 19 | 381 | 1376 | 799 | 633 | 0 | not-produced | `1910a3a1d2d3` |
+| `php8.4-v4.2` | arm64 | 19 | 381 | 1375 | 799 | 633 | 0 | not-produced | `ec4a21c2621c` |
+| `php8.5-debug-v5.2` | amd64 | 5 | 249 | 1138 | 1320 | 1156 | 0 | not-produced | `89ac5c27005c` |
+| `php8.5-debug-v5.2` | arm64 | 5 | 249 | 1132 | 1319 | 1156 | 0 | not-produced | `b5ffe2c4e000` |
+| `php8.5-max-v5.2` | amd64 | 26 | 488 | 1513 | 1500 | 1209 | 0 | not-produced | `069e5257cb45` |
+| `php8.5-max-v5.2` | arm64 | 26 | 488 | 1507 | 1499 | 1209 | 0 | not-produced | `044bb604bfef` |
+| `php8.5-min-v5.2` | amd64 | 2 | 115 | 566 | 888 | 463 | 0 | not-produced | `f15f8daadcf6` |
+| `php8.5-min-v5.2` | arm64 | 2 | 115 | 560 | 887 | 463 | 0 | not-produced | `7a246bc4d5ad` |
+| `php8.5-supervisord-v5.2` | amd64 | 5 | 270 | 1210 | 1347 | 1156 | 0 | not-produced | `583c00179bc0` |
+| `php8.5-supervisord-v5.2` | arm64 | 5 | 270 | 1204 | 1346 | 1156 | 0 | not-produced | `d039b4d84cec` |
+| `php8.5-v5.2` | amd64 | 5 | 249 | 1138 | 1320 | 1156 | 0 | not-produced | `b81bd734e046` |
+| `php8.5-v5.2` | arm64 | 5 | 249 | 1132 | 1319 | 1156 | 0 | not-produced | `dd9ff8eca1a1` |
 
-_`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as published**: unlike the tabulated counts earlier in this report they still include the 930 un-tabulated `linux-libc-dev` rows, so they intentionally exceed every tabulated count above. A `CRIT`/`HIGH` here with no matching row in any detail table is a kernel-header CVE -- see **Not tabulated** above. `Fixable` is also measured across both OS and library packages, wider than the OS-packages-only scope of the scan that feeds Copa -- severity plays no part in that difference._
+_`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as published**: unlike the tabulated counts earlier in this report they still include the 1366 un-tabulated `linux-libc-dev` rows, so they intentionally exceed every tabulated count above. A `CRIT`/`HIGH` here with no matching row in any detail table is a kernel-header CVE -- see **Not tabulated** above. `Fixable` is also measured across both OS and library packages, wider than the OS-packages-only scope of the scan that feeds Copa -- severity plays no part in that difference._
 
 ## Critical & high severity
 
 | CVE | Severity | Package | Status | Affects |
 |-----|----------|---------|--------|---------|
-| [CVE-2026-153128](https://nvd.nist.gov/vuln/detail/CVE-2026-153128) | CRITICAL | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-58062](https://nvd.nist.gov/vuln/detail/CVE-2026-58062) | CRITICAL | `libbcmail-java` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-59650](https://nvd.nist.gov/vuln/detail/CVE-2026-59650) | CRITICAL | `libbcmail-java` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-71885](https://nvd.nist.gov/vuln/detail/CVE-2026-71885) | CRITICAL | `libbcmail-java` | unpatched · no fix | 4 images · v3.8, v4.2, v5.2 |
@@ -165,17 +164,6 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-78408](https://nvd.nist.gov/vuln/detail/CVE-2026-78408) | HIGH | `bsdutils` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2026-78409](https://nvd.nist.gov/vuln/detail/CVE-2026-78409) | HIGH | `bsdutils` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2026-78410](https://nvd.nist.gov/vuln/detail/CVE-2026-78410) | HIGH | `bsdutils` | unpatched · no fix | 5 images · v5.2 |
-| [CVE-2026-147895](https://nvd.nist.gov/vuln/detail/CVE-2026-147895) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-148009](https://nvd.nist.gov/vuln/detail/CVE-2026-148009) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-148081](https://nvd.nist.gov/vuln/detail/CVE-2026-148081) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-155242](https://nvd.nist.gov/vuln/detail/CVE-2026-155242) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-155244](https://nvd.nist.gov/vuln/detail/CVE-2026-155244) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-155247](https://nvd.nist.gov/vuln/detail/CVE-2026-155247) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-155248](https://nvd.nist.gov/vuln/detail/CVE-2026-155248) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-155250](https://nvd.nist.gov/vuln/detail/CVE-2026-155250) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-155251](https://nvd.nist.gov/vuln/detail/CVE-2026-155251) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-155252](https://nvd.nist.gov/vuln/detail/CVE-2026-155252) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
-| [CVE-2026-155255](https://nvd.nist.gov/vuln/detail/CVE-2026-155255) | HIGH | `chromium-sandbox` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-12064](https://nvd.nist.gov/vuln/detail/CVE-2026-12064) | HIGH | `curl` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-6276](https://nvd.nist.gov/vuln/detail/CVE-2026-6276) | HIGH | `curl` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-8286](https://nvd.nist.gov/vuln/detail/CVE-2026-8286) | HIGH | `curl` | unpatched · no fix | 15 images · v3.8, v4.2 |
@@ -285,6 +273,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `krb5-multidev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `krb5-multidev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `krb5-multidev` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `krb5-multidev` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `krb5-multidev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `krb5-multidev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `krb5-multidev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-54369](https://nvd.nist.gov/vuln/detail/CVE-2026-54369) | HIGH | `libacl1` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
@@ -408,12 +398,17 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-78408](https://nvd.nist.gov/vuln/detail/CVE-2026-78408) | HIGH | `libblkid1` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2026-78409](https://nvd.nist.gov/vuln/detail/CVE-2026-78409) | HIGH | `libblkid1` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2026-78410](https://nvd.nist.gov/vuln/detail/CVE-2026-78410) | HIGH | `libblkid1` | unpatched · no fix | 5 images · v5.2 |
+| [CVE-2026-146838](https://nvd.nist.gov/vuln/detail/CVE-2026-146838) | HIGH | `libc-bin` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-146838](https://nvd.nist.gov/vuln/detail/CVE-2026-146838) | HIGH | `libc-dev-bin` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-146838](https://nvd.nist.gov/vuln/detail/CVE-2026-146838) | HIGH | `libc-l10n` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-146838](https://nvd.nist.gov/vuln/detail/CVE-2026-146838) | HIGH | `libc6` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-146838](https://nvd.nist.gov/vuln/detail/CVE-2026-146838) | HIGH | `libc6-dev` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-16554](https://nvd.nist.gov/vuln/detail/CVE-2026-16554) | HIGH | `libcjson1` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-29036](https://nvd.nist.gov/vuln/detail/CVE-2026-29036) | HIGH | `libcjson1` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-67215](https://nvd.nist.gov/vuln/detail/CVE-2026-67215) | HIGH | `libcjson1` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-67216](https://nvd.nist.gov/vuln/detail/CVE-2026-67216) | HIGH | `libcjson1` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-87933](https://nvd.nist.gov/vuln/detail/CVE-2026-87933) | HIGH | `libcjson1` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
-| [CVE-2026-154195](https://nvd.nist.gov/vuln/detail/CVE-2026-154195) | HIGH | `libcryptsetup12` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-154195](https://nvd.nist.gov/vuln/detail/CVE-2026-154195) | HIGH | `libcryptsetup12` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-154197](https://nvd.nist.gov/vuln/detail/CVE-2026-154197) | HIGH | `libcryptsetup12` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-34990](https://nvd.nist.gov/vuln/detail/CVE-2026-34990) | HIGH | `libcups2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-34980](https://nvd.nist.gov/vuln/detail/CVE-2026-34980) | HIGH | `libcups2t64` | unpatched · no fix | 4 images · v5.2 |
@@ -472,6 +467,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `libgssapi-krb5-2` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `libgssapi-krb5-2` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `libgssapi-krb5-2` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `libgssapi-krb5-2` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `libgssapi-krb5-2` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libgssapi-krb5-2` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libgssapi-krb5-2` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/CVE-2026-107364) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -487,6 +484,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libgssrpc4` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-145195](https://nvd.nist.gov/vuln/detail/CVE-2026-145195) | HIGH | `libgstreamer-gl1.0-0` | unpatched · no fix | 1 image · v5.2 |
@@ -527,6 +526,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `libk5crypto3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `libk5crypto3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `libk5crypto3` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `libk5crypto3` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `libk5crypto3` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libk5crypto3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libk5crypto3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/CVE-2026-107364) | HIGH | `libkadm5clnt-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -542,6 +543,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `libkadm5clnt-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `libkadm5clnt-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `libkadm5clnt-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `libkadm5clnt-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `libkadm5clnt-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libkadm5clnt-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libkadm5clnt-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/CVE-2026-107364) | HIGH | `libkadm5srv-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -557,6 +560,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `libkadm5srv-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `libkadm5srv-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `libkadm5srv-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `libkadm5srv-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `libkadm5srv-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libkadm5srv-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libkadm5srv-mit12` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/CVE-2026-107364) | HIGH | `libkdb5-10` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -572,6 +577,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `libkdb5-10` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `libkdb5-10` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `libkdb5-10` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `libkdb5-10` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `libkdb5-10` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libkdb5-10` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libkdb5-10` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/CVE-2026-107364) | HIGH | `libkrb5-3` | unpatched · no fix | 15 images · v3.8, v4.2 |
@@ -587,6 +594,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `libkrb5-3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `libkrb5-3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `libkrb5-3` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `libkrb5-3` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `libkrb5-3` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libkrb5-3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libkrb5-3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/CVE-2026-107364) | HIGH | `libkrb5-dev` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -602,6 +611,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `libkrb5-dev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `libkrb5-dev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `libkrb5-dev` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `libkrb5-dev` | unpatched · no fix | 3 images · v3.8, v4.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `libkrb5-dev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libkrb5-dev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libkrb5-dev` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-107364](https://nvd.nist.gov/vuln/detail/CVE-2026-107364) | HIGH | `libkrb5support0` | unpatched · no fix | 15 images · v3.8, v4.2 |
@@ -617,6 +628,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-118380](https://nvd.nist.gov/vuln/detail/CVE-2026-118380) | HIGH | `libkrb5support0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-119079](https://nvd.nist.gov/vuln/detail/CVE-2026-119079) | HIGH | `libkrb5support0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-137717](https://nvd.nist.gov/vuln/detail/CVE-2026-137717) | HIGH | `libkrb5support0` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-144713](https://nvd.nist.gov/vuln/detail/CVE-2026-144713) | HIGH | `libkrb5support0` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | HIGH | `libkrb5support0` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-71199](https://nvd.nist.gov/vuln/detail/CVE-2026-71199) | HIGH | `libkrb5support0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-71200](https://nvd.nist.gov/vuln/detail/CVE-2026-71200) | HIGH | `libkrb5support0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-76642](https://nvd.nist.gov/vuln/detail/CVE-2026-76642) | HIGH | `liblastlog2-2` | unpatched · no fix | 5 images · v5.2 |
@@ -628,7 +641,6 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-120972](https://nvd.nist.gov/vuln/detail/CVE-2026-120972) | HIGH | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-125628](https://nvd.nist.gov/vuln/detail/CVE-2026-125628) | HIGH | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-126983](https://nvd.nist.gov/vuln/detail/CVE-2026-126983) | HIGH | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
-| [CVE-2026-135109](https://nvd.nist.gov/vuln/detail/CVE-2026-135109) | HIGH | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-151236](https://nvd.nist.gov/vuln/detail/CVE-2026-151236) | HIGH | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-58221](https://nvd.nist.gov/vuln/detail/CVE-2026-58221) | HIGH | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-58222](https://nvd.nist.gov/vuln/detail/CVE-2026-58222) | HIGH | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
@@ -721,6 +733,7 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-120435](https://nvd.nist.gov/vuln/detail/CVE-2026-120435) | HIGH | `libnetpbm11t64` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-120436](https://nvd.nist.gov/vuln/detail/CVE-2026-120436) | HIGH | `libnetpbm11t64` | unpatched · no fix | 4 images · v5.2 |
 | [CVE-2026-16742](https://nvd.nist.gov/vuln/detail/CVE-2026-16742) | HIGH | `libnss-systemd` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-149235](https://nvd.nist.gov/vuln/detail/CVE-2026-149235) | HIGH | `libnss3` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-27489](https://nvd.nist.gov/vuln/detail/CVE-2026-27489) | HIGH | `libonnx1t64` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2026-49114](https://nvd.nist.gov/vuln/detail/CVE-2026-49114) | HIGH | `libonnx1t64` | unpatched · no fix | 1 image · v5.2 |
 | [CVE-2025-12495](https://nvd.nist.gov/vuln/detail/CVE-2025-12495) | HIGH | `libopenexr-3-1-30` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
@@ -828,7 +841,6 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-120972](https://nvd.nist.gov/vuln/detail/CVE-2026-120972) | HIGH | `libsmbclient` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-125628](https://nvd.nist.gov/vuln/detail/CVE-2026-125628) | HIGH | `libsmbclient` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-126983](https://nvd.nist.gov/vuln/detail/CVE-2026-126983) | HIGH | `libsmbclient` | unpatched · no fix | 12 images · v3.8, v4.2 |
-| [CVE-2026-135109](https://nvd.nist.gov/vuln/detail/CVE-2026-135109) | HIGH | `libsmbclient` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-151236](https://nvd.nist.gov/vuln/detail/CVE-2026-151236) | HIGH | `libsmbclient` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-58221](https://nvd.nist.gov/vuln/detail/CVE-2026-58221) | HIGH | `libsmbclient` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-58222](https://nvd.nist.gov/vuln/detail/CVE-2026-58222) | HIGH | `libsmbclient` | unpatched · no fix | 12 images · v3.8, v4.2 |
@@ -957,7 +969,6 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-120972](https://nvd.nist.gov/vuln/detail/CVE-2026-120972) | HIGH | `libwbclient0` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-125628](https://nvd.nist.gov/vuln/detail/CVE-2026-125628) | HIGH | `libwbclient0` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-126983](https://nvd.nist.gov/vuln/detail/CVE-2026-126983) | HIGH | `libwbclient0` | unpatched · no fix | 12 images · v3.8, v4.2 |
-| [CVE-2026-135109](https://nvd.nist.gov/vuln/detail/CVE-2026-135109) | HIGH | `libwbclient0` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-151236](https://nvd.nist.gov/vuln/detail/CVE-2026-151236) | HIGH | `libwbclient0` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-58221](https://nvd.nist.gov/vuln/detail/CVE-2026-58221) | HIGH | `libwbclient0` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-58222](https://nvd.nist.gov/vuln/detail/CVE-2026-58222) | HIGH | `libwbclient0` | unpatched · no fix | 12 images · v3.8, v4.2 |
@@ -975,6 +986,8 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-86144](https://nvd.nist.gov/vuln/detail/CVE-2026-86144) | HIGH | `libxml2` | unpatched · no fix | 20 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-88807](https://nvd.nist.gov/vuln/detail/CVE-2026-88807) | HIGH | `libxrender1` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-94286](https://nvd.nist.gov/vuln/detail/CVE-2026-94286) | HIGH | `libxtst6` | unpatched · no fix | 7 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-146838](https://nvd.nist.gov/vuln/detail/CVE-2026-146838) | HIGH | `locales` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
+| [CVE-2026-146838](https://nvd.nist.gov/vuln/detail/CVE-2026-146838) | HIGH | `locales-all` | unpatched · no fix | 16 images · v3.8, v4.2, v5.2 |
 | [CVE-2026-76642](https://nvd.nist.gov/vuln/detail/CVE-2026-76642) | HIGH | `login` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2026-78408](https://nvd.nist.gov/vuln/detail/CVE-2026-78408) | HIGH | `login` | unpatched · no fix | 5 images · v5.2 |
 | [CVE-2026-78409](https://nvd.nist.gov/vuln/detail/CVE-2026-78409) | HIGH | `login` | unpatched · no fix | 5 images · v5.2 |
@@ -1032,7 +1045,6 @@ _`CRIT`-`UNK` and `Fixable` above are **raw Trivy totals for the image as publis
 | [CVE-2026-120972](https://nvd.nist.gov/vuln/detail/CVE-2026-120972) | HIGH | `samba-libs` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-125628](https://nvd.nist.gov/vuln/detail/CVE-2026-125628) | HIGH | `samba-libs` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-126983](https://nvd.nist.gov/vuln/detail/CVE-2026-126983) | HIGH | `samba-libs` | unpatched · no fix | 12 images · v3.8, v4.2 |
-| [CVE-2026-135109](https://nvd.nist.gov/vuln/detail/CVE-2026-135109) | HIGH | `samba-libs` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-151236](https://nvd.nist.gov/vuln/detail/CVE-2026-151236) | HIGH | `samba-libs` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-58221](https://nvd.nist.gov/vuln/detail/CVE-2026-58221) | HIGH | `samba-libs` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-58222](https://nvd.nist.gov/vuln/detail/CVE-2026-58222) | HIGH | `samba-libs` | unpatched · no fix | 12 images · v3.8, v4.2 |
