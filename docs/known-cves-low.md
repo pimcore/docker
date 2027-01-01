@@ -1,6 +1,6 @@
 # Known CVEs — LOW and UNKNOWN
 
-_Generated 2026-12-30 02:47 UTC._ Back to the [summary](known-cves.md).
+_Generated 2027-01-01 02:48 UTC._ Back to the [summary](known-cves.md).
 
 | CVE | Severity | Package | Status | Affects |
 |-----|----------|---------|--------|---------|
@@ -1299,27 +1299,17 @@ _Generated 2026-12-30 02:47 UTC._ Back to the [summary](known-cves.md).
 | `TEMP-0000000-FCA4C0` | UNKNOWN | `libseccomp2` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-159355](https://nvd.nist.gov/vuln/detail/CVE-2026-159355) | UNKNOWN | `libsndfile1` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-159356](https://nvd.nist.gov/vuln/detail/CVE-2026-159356) | UNKNOWN | `libsndfile1` | unpatched · no fix | 12 images · v3.8, v4.2 |
-| [CVE-2026-159445](https://nvd.nist.gov/vuln/detail/CVE-2026-159445) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159446](https://nvd.nist.gov/vuln/detail/CVE-2026-159446) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159447](https://nvd.nist.gov/vuln/detail/CVE-2026-159447) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159448](https://nvd.nist.gov/vuln/detail/CVE-2026-159448) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159449](https://nvd.nist.gov/vuln/detail/CVE-2026-159449) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159450](https://nvd.nist.gov/vuln/detail/CVE-2026-159450) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159451](https://nvd.nist.gov/vuln/detail/CVE-2026-159451) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159452](https://nvd.nist.gov/vuln/detail/CVE-2026-159452) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159453](https://nvd.nist.gov/vuln/detail/CVE-2026-159453) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159454](https://nvd.nist.gov/vuln/detail/CVE-2026-159454) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159455](https://nvd.nist.gov/vuln/detail/CVE-2026-159455) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159456](https://nvd.nist.gov/vuln/detail/CVE-2026-159456) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159457](https://nvd.nist.gov/vuln/detail/CVE-2026-159457) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159458](https://nvd.nist.gov/vuln/detail/CVE-2026-159458) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159459](https://nvd.nist.gov/vuln/detail/CVE-2026-159459) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
-| [CVE-2026-159460](https://nvd.nist.gov/vuln/detail/CVE-2026-159460) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-159502](https://nvd.nist.gov/vuln/detail/CVE-2026-159502) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-159503](https://nvd.nist.gov/vuln/detail/CVE-2026-159503) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-159504](https://nvd.nist.gov/vuln/detail/CVE-2026-159504) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-161338](https://nvd.nist.gov/vuln/detail/CVE-2026-161338) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-161339](https://nvd.nist.gov/vuln/detail/CVE-2026-161339) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-162305](https://nvd.nist.gov/vuln/detail/CVE-2026-162305) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-162306](https://nvd.nist.gov/vuln/detail/CVE-2026-162306) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-162307](https://nvd.nist.gov/vuln/detail/CVE-2026-162307) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-162312](https://nvd.nist.gov/vuln/detail/CVE-2026-162312) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-162442](https://nvd.nist.gov/vuln/detail/CVE-2026-162442) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-162672](https://nvd.nist.gov/vuln/detail/CVE-2026-162672) | UNKNOWN | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | `TEMP-1159383-A1979E` | UNKNOWN | `libsrt1.5-gnutls` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-76809](https://nvd.nist.gov/vuln/detail/CVE-2026-76809) | UNKNOWN | `libwildmidi2` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-156182](https://nvd.nist.gov/vuln/detail/CVE-2026-156182) | UNKNOWN | `libxml2` | unpatched · no fix | 15 images · v3.8, v4.2 |

@@ -1,6 +1,6 @@
 # Known CVEs — MEDIUM
 
-_Generated 2026-12-30 02:47 UTC._ Back to the [summary](known-cves.md).
+_Generated 2027-01-01 02:48 UTC._ Back to the [summary](known-cves.md).
 
 | CVE | Severity | Package | Status | Affects |
 |-----|----------|---------|--------|---------|
@@ -374,7 +374,6 @@ _Generated 2026-12-30 02:47 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-150132](https://nvd.nist.gov/vuln/detail/CVE-2026-150132) | MEDIUM | `libcaca0` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-150133](https://nvd.nist.gov/vuln/detail/CVE-2026-150133) | MEDIUM | `libcaca0` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-150134](https://nvd.nist.gov/vuln/detail/CVE-2026-150134) | MEDIUM | `libcaca0` | unpatched · no fix | 12 images · v3.8, v4.2 |
-| [CVE-2026-67217](https://nvd.nist.gov/vuln/detail/CVE-2026-67217) | MEDIUM | `libcjson1` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-149919](https://nvd.nist.gov/vuln/detail/CVE-2026-149919) | MEDIUM | `libclone-perl` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-151076](https://nvd.nist.gov/vuln/detail/CVE-2026-151076) | MEDIUM | `libclone-perl` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2024-47554](https://nvd.nist.gov/vuln/detail/CVE-2024-47554) | MEDIUM | `libcommons-io-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -591,6 +590,7 @@ _Generated 2026-12-30 02:47 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-125634](https://nvd.nist.gov/vuln/detail/CVE-2026-125634) | MEDIUM | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-135107](https://nvd.nist.gov/vuln/detail/CVE-2026-135107) | MEDIUM | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-135109](https://nvd.nist.gov/vuln/detail/CVE-2026-135109) | MEDIUM | `libldb2` | unpatched · no fix | 12 images · v3.8, v4.2 |
+| [CVE-2026-137063](https://nvd.nist.gov/vuln/detail/CVE-2026-137063) | MEDIUM | `liblept5` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-101353](https://nvd.nist.gov/vuln/detail/CVE-2026-101353) | MEDIUM | `liblibreoffice-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101929](https://nvd.nist.gov/vuln/detail/CVE-2026-101929) | MEDIUM | `liblibreoffice-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
 | [CVE-2026-101932](https://nvd.nist.gov/vuln/detail/CVE-2026-101932) | MEDIUM | `liblibreoffice-java` | unpatched · no fix | 3 images · v3.8, v4.2 |
@@ -1625,12 +1625,35 @@ _Generated 2026-12-30 02:47 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-156333](https://nvd.nist.gov/vuln/detail/CVE-2026-156333) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-156334](https://nvd.nist.gov/vuln/detail/CVE-2026-156334) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-156335](https://nvd.nist.gov/vuln/detail/CVE-2026-156335) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159445](https://nvd.nist.gov/vuln/detail/CVE-2026-159445) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159446](https://nvd.nist.gov/vuln/detail/CVE-2026-159446) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159447](https://nvd.nist.gov/vuln/detail/CVE-2026-159447) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159448](https://nvd.nist.gov/vuln/detail/CVE-2026-159448) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159449](https://nvd.nist.gov/vuln/detail/CVE-2026-159449) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159450](https://nvd.nist.gov/vuln/detail/CVE-2026-159450) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159451](https://nvd.nist.gov/vuln/detail/CVE-2026-159451) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159453](https://nvd.nist.gov/vuln/detail/CVE-2026-159453) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159454](https://nvd.nist.gov/vuln/detail/CVE-2026-159454) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159455](https://nvd.nist.gov/vuln/detail/CVE-2026-159455) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159456](https://nvd.nist.gov/vuln/detail/CVE-2026-159456) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159457](https://nvd.nist.gov/vuln/detail/CVE-2026-159457) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159458](https://nvd.nist.gov/vuln/detail/CVE-2026-159458) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159459](https://nvd.nist.gov/vuln/detail/CVE-2026-159459) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-159460](https://nvd.nist.gov/vuln/detail/CVE-2026-159460) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-50812](https://nvd.nist.gov/vuln/detail/CVE-2026-50812) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-50813](https://nvd.nist.gov/vuln/detail/CVE-2026-50813) | MEDIUM | `libsqlite3-0` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-107495](https://nvd.nist.gov/vuln/detail/CVE-2026-107495) | MEDIUM | `libssl-dev` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-107496](https://nvd.nist.gov/vuln/detail/CVE-2026-107496) | MEDIUM | `libssl-dev` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-133887](https://nvd.nist.gov/vuln/detail/CVE-2026-133887) | MEDIUM | `libssl-dev` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-136763](https://nvd.nist.gov/vuln/detail/CVE-2026-136763) | MEDIUM | `libssl-dev` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-72896](https://nvd.nist.gov/vuln/detail/CVE-2026-72896) | MEDIUM | `libssl-dev` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-84786](https://nvd.nist.gov/vuln/detail/CVE-2026-84786) | MEDIUM | `libssl-dev` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-95690](https://nvd.nist.gov/vuln/detail/CVE-2026-95690) | MEDIUM | `libssl-dev` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-107495](https://nvd.nist.gov/vuln/detail/CVE-2026-107495) | MEDIUM | `libssl3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-107496](https://nvd.nist.gov/vuln/detail/CVE-2026-107496) | MEDIUM | `libssl3` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-133887](https://nvd.nist.gov/vuln/detail/CVE-2026-133887) | MEDIUM | `libssl3` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-136763](https://nvd.nist.gov/vuln/detail/CVE-2026-136763) | MEDIUM | `libssl3` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-72896](https://nvd.nist.gov/vuln/detail/CVE-2026-72896) | MEDIUM | `libssl3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-84786](https://nvd.nist.gov/vuln/detail/CVE-2026-84786) | MEDIUM | `libssl3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-95690](https://nvd.nist.gov/vuln/detail/CVE-2026-95690) | MEDIUM | `libssl3` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-102010](https://nvd.nist.gov/vuln/detail/CVE-2026-102010) | MEDIUM | `libstdc++6` | unpatched · no fix | 15 images · v3.8, v4.2 |
@@ -1968,7 +1991,11 @@ _Generated 2026-12-30 02:47 UTC._ Back to the [summary](known-cves.md).
 | [CVE-2026-60001](https://nvd.nist.gov/vuln/detail/CVE-2026-60001) | MEDIUM | `openssh-client` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-73282](https://nvd.nist.gov/vuln/detail/CVE-2026-73282) | MEDIUM | `openssh-client` | unpatched · no fix | 12 images · v3.8, v4.2 |
 | [CVE-2026-73283](https://nvd.nist.gov/vuln/detail/CVE-2026-73283) | MEDIUM | `openssh-client` | unpatched · no fix | 12 images · v3.8, v4.2 |
+| [CVE-2026-107495](https://nvd.nist.gov/vuln/detail/CVE-2026-107495) | MEDIUM | `openssl` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-107496](https://nvd.nist.gov/vuln/detail/CVE-2026-107496) | MEDIUM | `openssl` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-133887](https://nvd.nist.gov/vuln/detail/CVE-2026-133887) | MEDIUM | `openssl` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-136763](https://nvd.nist.gov/vuln/detail/CVE-2026-136763) | MEDIUM | `openssl` | unpatched · no fix | 15 images · v3.8, v4.2 |
+| [CVE-2026-72896](https://nvd.nist.gov/vuln/detail/CVE-2026-72896) | MEDIUM | `openssl` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-84786](https://nvd.nist.gov/vuln/detail/CVE-2026-84786) | MEDIUM | `openssl` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-95690](https://nvd.nist.gov/vuln/detail/CVE-2026-95690) | MEDIUM | `openssl` | unpatched · no fix | 15 images · v3.8, v4.2 |
 | [CVE-2026-139841](https://nvd.nist.gov/vuln/detail/CVE-2026-139841) | MEDIUM | `perl` | unpatched · no fix | 12 images · v3.8, v4.2 |
